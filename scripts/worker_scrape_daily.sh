@@ -1,190 +1,84 @@
 #!/usr/bin/env bash
-# worker_scrape_daily.sh v4
-# v4 changes (over v3):
-#   - MAX_SECS now has 10-min buffer before GHA 360min hard kill
-#   - break 2 equivalent not needed here (single loop)
-#   - Everything else carried from v3 (set -e removed, date parser fixed,
-#     elapsed_min computed in bash, rate-limit cascade abort)
-
+# worker_scrape_daily.sh v5 (wrapper) - TM-01 / TM-06 fix, CANDIDATE_PENDING_OWNER (D2=A, D3=A)
+# What changed vs v4 (v4 logic is kept byte-for-byte in worker_scrape_one_season.sh):
+#   1. Scrapes TWO season labels per day: $SEASON and $SEASON-1 (override with SEASONS="2026 2025").
+#      Reason: calendar-year leagues keep label 2025 for league-year 2026 (ARG2 saison_id=2025 = Feb-Nov 2026).
+#   2. The run is RED (exit 1) when it did not produce truthful data:
+#        - no manifest for a label (inner script died early)       -> NO_MANIFEST
+#        - any partition FAILED (docker exit non-zero)             -> FAILED
+#        - zero READY partitions across all labels                 -> NO_DATA  (the 4 Dec 2026 failure mode)
+#        - EMPTY_POLICY=ANY: any EMPTY partition also fails (strict R8 behaviour)
+#   3. Writes data/_manifests/<account>/run_summary_<run_id>.json (per label ready/empty/failed counts).
+# Env in: ACCOUNT_ID SEASON DCARIBOU_IMAGE COMP_COOLDOWN_S MAX_MINUTES (as v4). Optional: SEASONS, EMPTY_POLICY=ALL|ANY
 set -u
 
-START_EPOCH=$(date -u +%s)
-# 10-min buffer: stop scraping before GHA SIGKILLs us at 360min
-MAX_SECS=$(( ( ${MAX_MINUTES:-320} - 10 ) * 60 ))
-COOLDOWN=${COMP_COOLDOWN_S:-30}
-COMPS_JSONL=".tm-control/competitions_raw.jsonl"
-CONSECUTIVE_FAIL_LIMIT=${CONSECUTIVE_FAIL_LIMIT:-3}
+: "${ACCOUNT_ID:?ACCOUNT_ID missing}"
+: "${SEASON:?SEASON missing}"
+if ! [[ "$SEASON" =~ ^[0-9]{4}$ ]]; then echo "FATAL: SEASON must be 4 digits (got '$SEASON')" >&2; exit 2; fi
 
-echo "=== daily scrape: account=${ACCOUNT_ID} season=${SEASON} ==="
-echo "  budget: $((MAX_SECS / 60))min (MAX_MINUTES=${MAX_MINUTES:-320}, -10min buffer)"
+SEASONS="${SEASONS:-$SEASON $((SEASON - 1))}"
+EMPTY_POLICY="${EMPTY_POLICY:-ALL}"
+case "$EMPTY_POLICY" in ALL|ANY) ;; *) echo "FATAL: EMPTY_POLICY must be ALL or ANY" >&2; exit 2 ;; esac
+export RUN_ID="${GITHUB_RUN_ID:-manual-$(date -u +%Y%m%dT%H%M%SZ)}"
+INNER="${INNER_SCRIPT:-.tm-control/scripts/worker_scrape_one_season.sh}"
+SUMMARY_DIR="data/_manifests/${ACCOUNT_ID}"
+mkdir -p "$SUMMARY_DIR"
 
-if [[ ! -s "$COMPS_JSONL" ]]; then
-    echo "FATAL: $COMPS_JSONL missing. Re-run discovery on tm-control."
-    exit 0
-fi
-echo "competitions_raw: $(wc -l < "$COMPS_JSONL") entries"
+# time budget is shared: each label gets an equal slice of MAX_MINUTES
+N_SEASONS=$(echo "$SEASONS" | wc -w)
+TOTAL_MIN="${MAX_MINUTES:-320}"
+SLICE_MIN=$(( TOTAL_MIN / N_SEASONS ))
+(( SLICE_MIN < 15 )) && SLICE_MIN=15
 
-COMPS=$(python3 -c "
-import json, os
-with open('.tm-control/assignments.json') as f:
-    a = json.load(f)
-print(' '.join(a['by_account'].get(os.environ['ACCOUNT_ID'], [])))
-" 2>/dev/null)
+echo "=== daily scrape v5: account=${ACCOUNT_ID} labels=[${SEASONS}] empty_policy=${EMPTY_POLICY} slice=${SLICE_MIN}min run=${RUN_ID} ==="
 
-if [[ -z "$COMPS" ]]; then
-    echo "No competitions assigned to account ${ACCOUNT_ID}."
-    exit 0
-fi
-
-COUNT=$(echo "$COMPS" | wc -w)
-echo "Assigned: ${COUNT} competitions"
-
-IDX=0
-FAILS=0
-CONSECUTIVE_FAILS=0
-
-for COMP in $COMPS; do
-    IDX=$((IDX+1))
-    ELAPSED=$(( $(date -u +%s) - START_EPOCH ))
-    if (( ELAPSED > MAX_SECS )); then
-        echo "⏰ Budget exhausted at ${IDX}/${COUNT} (${ELAPSED}s)."
-        break
-    fi
-
-    if (( CONSECUTIVE_FAILS >= CONSECUTIVE_FAIL_LIMIT )); then
-        REMAINING=$((COUNT - IDX + 1))
-        echo "⚠ ${CONSECUTIVE_FAILS} consecutive failures → TM throttling suspected."
-        echo "  Aborting at ${IDX}/${COUNT}, skipping ${REMAINING} remaining."
-        break
-    fi
-
-    OUT_DIR="data/${COMP}/${SEASON}"
-    mkdir -p "$OUT_DIR"
-
+TOTAL_READY=0; TOTAL_EMPTY=0; TOTAL_FAILED=0; MISSING=0
+SUMMARY_ROWS=""
+for S in $SEASONS; do
     echo ""
-    echo "━━ [$IDX/$COUNT] ${COMP} ━━━━━━━━━━━━━━━━━━━━━━━━"
-
-    COMP_JSON=$(python3 -c "
+    echo "######## label ${S} ########"
+    SEASON="$S" MAX_MINUTES="$SLICE_MIN" bash "$INNER"
+    RC=$?
+    MAN="data/_manifests/${ACCOUNT_ID}/${S}/${RUN_ID}.json"
+    if [[ ! -s "$MAN" ]]; then
+        echo "SEASON_SUMMARY season=${S} inner_rc=${RC} NO_MANIFEST"
+        MISSING=$((MISSING + 1))
+        SUMMARY_ROWS="${SUMMARY_ROWS}${S}:NO_MANIFEST "
+        continue
+    fi
+    COUNTS=$(python3 - "$MAN" <<'PY'
 import json, sys
-with open('${COMPS_JSONL}') as f:
-    for line in f:
-        line = line.strip()
-        if not line: continue
-        try: obj = json.loads(line)
-        except json.JSONDecodeError: continue
-        href = obj.get('href','') or ''
-        last = href.strip('/').split('/')[-1] if href else ''
-        if last.upper() == '${COMP}'.upper():
-            print(line); sys.exit(0)
-sys.exit(1)
-" 2>/dev/null)
-
-    if [[ -z "$COMP_JSON" ]]; then
-        echo "  SKIP: ${COMP} not in competitions_raw.jsonl"
-        continue
-    fi
-
-    GAMES_OK=0
-    if echo "$COMP_JSON" | docker run --rm -i "$DCARIBOU_IMAGE" \
-         python -m tfmkt games -s "$SEASON" \
-         > "${OUT_DIR}/games.jsonl.tmp" 2> "${OUT_DIR}/games.stderr.log"; then
-        if [[ -s "${OUT_DIR}/games.jsonl.tmp" ]]; then
-            mv "${OUT_DIR}/games.jsonl.tmp" "${OUT_DIR}/games.jsonl"
-            rm -f "${OUT_DIR}/games.stderr.log"
-            echo "  games: $(wc -l < "${OUT_DIR}/games.jsonl") rows"
-            GAMES_OK=1
-            CONSECUTIVE_FAILS=0
-        else
-            rm -f "${OUT_DIR}/games.jsonl.tmp"
-            rm -f "${OUT_DIR}/games.stderr.log"
-            echo "  games: empty (dcaribou succeeded but 0 rows — likely no season)"
-            CONSECUTIVE_FAILS=0
-        fi
-    else
-        echo "  games: FAILED (exit non-zero)"
-        tail -3 "${OUT_DIR}/games.stderr.log" 2>/dev/null | sed 's/^/    /'
-        rm -f "${OUT_DIR}/games.jsonl.tmp"
-        FAILS=$((FAILS+1))
-        CONSECUTIVE_FAILS=$((CONSECUTIVE_FAILS+1))
-    fi
-
-    if (( GAMES_OK == 0 )); then
-        sleep "$COOLDOWN"
-        continue
-    fi
-
-    # Recent games filter (last 7 days, 'Day, DD/MM/YY' format)
-    python3 - <<'PY' "${OUT_DIR}/games.jsonl" "${OUT_DIR}/games_recent.jsonl"
-import json, sys, datetime as dt
-
-src, dst = sys.argv[1], sys.argv[2]
-today   = dt.datetime.now(dt.timezone.utc).date()
-cutoff  = today - dt.timedelta(days=7)
-ceiling = today + dt.timedelta(days=1)
-
-def parse_tm(s):
-    if not s: return None
-    s = s.strip()
-    if "," in s:
-        s = s.split(",", 1)[1].strip()
-    for fmt in ("%d/%m/%y", "%d/%m/%Y"):
-        try:
-            return dt.datetime.strptime(s, fmt).date()
-        except ValueError:
-            continue
-    return None
-
-recent = []
-total = 0
-with open(src) as f:
-    for line in f:
-        line = line.strip()
-        if not line: continue
-        total += 1
-        try:
-            g = json.loads(line)
-        except json.JSONDecodeError:
-            continue
-        gd = parse_tm(g.get("date", ""))
-        if gd and cutoff <= gd <= ceiling:
-            recent.append(line)
-
-with open(dst, "w") as f:
-    f.write("\n".join(recent))
-    if recent: f.write("\n")
-
-print(f"  recent: {len(recent)} of {total}")
+p = json.load(open(sys.argv[1]))["partitions"]
+c = {"READY": 0, "EMPTY": 0, "FAILED": 0}
+for x in p:
+    c[x["status"]] += 1
+print(c["READY"], c["EMPTY"], c["FAILED"])
 PY
-
-    if [[ -s "${OUT_DIR}/games_recent.jsonl" ]]; then
-        if cat "${OUT_DIR}/games_recent.jsonl" \
-           | docker run --rm -i "$DCARIBOU_IMAGE" \
-               python -m tfmkt game_lineups \
-               > "${OUT_DIR}/game_lineups.jsonl.tmp" 2> "${OUT_DIR}/lineups.stderr.log"; then
-            if [[ -s "${OUT_DIR}/game_lineups.jsonl.tmp" ]]; then
-                mv "${OUT_DIR}/game_lineups.jsonl.tmp" "${OUT_DIR}/game_lineups.jsonl"
-                rm -f "${OUT_DIR}/lineups.stderr.log"
-                echo "  lineups: $(wc -l < "${OUT_DIR}/game_lineups.jsonl") rows"
-            else
-                rm -f "${OUT_DIR}/game_lineups.jsonl.tmp"
-                echo "  lineups: EMPTY"
-                tail -3 "${OUT_DIR}/lineups.stderr.log" 2>/dev/null | sed 's/^/    /'
-            fi
-        else
-            echo "  lineups: failed"
-            rm -f "${OUT_DIR}/game_lineups.jsonl.tmp"
-        fi
-    fi
-    rm -f "${OUT_DIR}/games_recent.jsonl"
-
-    sleep "$COOLDOWN"
+)
+    read -r R E F <<< "$COUNTS"
+    echo "SEASON_SUMMARY season=${S} inner_rc=${RC} ready=${R} empty=${E} failed=${F}"
+    TOTAL_READY=$((TOTAL_READY + R)); TOTAL_EMPTY=$((TOTAL_EMPTY + E)); TOTAL_FAILED=$((TOTAL_FAILED + F))
+    SUMMARY_ROWS="${SUMMARY_ROWS}${S}:${R}/${E}/${F} "
 done
 
-FINAL_ELAPSED=$(( $(date -u +%s) - START_EPOCH ))
-ELAPSED_MIN=$(( (FINAL_ELAPSED + 59) / 60 ))
+python3 - "$SUMMARY_DIR/run_summary_${RUN_ID}.json" "$ACCOUNT_ID" "$SEASONS" "$EMPTY_POLICY" \
+    "$TOTAL_READY" "$TOTAL_EMPTY" "$TOTAL_FAILED" "$MISSING" "$SUMMARY_ROWS" <<'PY'
+import json, sys, datetime as dt
+out, acct, seasons, pol, r, e, f, m, rows = sys.argv[1:10]
+json.dump({"account_id": acct, "labels": seasons.split(), "empty_policy": pol,
+           "ready": int(r), "empty": int(e), "failed": int(f), "labels_without_manifest": int(m),
+           "per_label_ready_empty_failed": rows.split(),
+           "observed_at": dt.datetime.now(dt.timezone.utc).isoformat()}, open(out, "w"), indent=2, sort_keys=True)
+PY
 
+VERDICT="OK"
+if (( MISSING > 0 )); then VERDICT="NO_MANIFEST"
+elif (( TOTAL_FAILED > 0 )); then VERDICT="FAILED"
+elif (( TOTAL_READY == 0 )); then VERDICT="NO_DATA"
+elif [[ "$EMPTY_POLICY" == "ANY" ]] && (( TOTAL_EMPTY > 0 )); then VERDICT="EMPTY_PARTITIONS"
+fi
 echo ""
-echo "=== done: ${IDX}/${COUNT} comps, ${FAILS} failed, ${FINAL_ELAPSED}s (${ELAPSED_MIN}min) ==="
-echo "elapsed_min=${ELAPSED_MIN}" >> "${GITHUB_OUTPUT:-/dev/null}"
-
-exit 0
+echo "=== RUN_VERDICT=${VERDICT} ready=${TOTAL_READY} empty=${TOTAL_EMPTY} failed=${TOTAL_FAILED} missing_manifests=${MISSING} ==="
+echo "run_verdict=${VERDICT}" >> "${GITHUB_OUTPUT:-/dev/null}"
+[[ "$VERDICT" == "OK" ]] && exit 0
+exit 1
