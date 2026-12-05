@@ -12,6 +12,12 @@ if [[ -z "${SEASONS_TO_SCRAPE:-}" ]]; then
     exit 0
 fi
 
+# --- DIMS hook (added 2026-12-05): the token DIMS in SEASONS_TO_SCRAPE runs the dimension job (workers without a slice skip it at once), the rest are season labels.
+if [[ " ${SEASONS_TO_SCRAPE} " == *" DIMS "* ]]; then
+    SEASONS_TO_SCRAPE="$(echo " ${SEASONS_TO_SCRAPE} " | sed 's/ DIMS / /g' | xargs)"
+    bash .tm-control/scripts/worker_scrape_dims.sh || echo "dims job exited non-zero (continuing)"
+    if [[ -z "${SEASONS_TO_SCRAPE}" ]]; then echo "only DIMS scheduled - done"; exit 0; fi
+fi
 START_EPOCH=$(date -u +%s)
 # 10-min buffer before GHA SIGKILL at 360min
 MAX_SECS=$(( ( ${MAX_MINUTES:-320} - 10 ) * 60 ))
