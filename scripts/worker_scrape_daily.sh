@@ -16,7 +16,9 @@ set -u
 : "${SEASON:?SEASON missing}"
 if ! [[ "$SEASON" =~ ^[0-9]{4}$ ]]; then echo "FATAL: SEASON must be 4 digits (got '$SEASON')" >&2; exit 2; fi
 
-SEASONS="${SEASONS:-$SEASON $((SEASON - 1))}"
+if [[ -z "${SEASONS:-}" ]]; then   # previous label only on Sundays (UTC): keeps the monthly quota safe (fix 2026-12-06)
+    if [[ "${TM_DAILY_DOW:-$(date -u +%u)}" == "7" ]]; then SEASONS="$SEASON $((SEASON - 1))"; else SEASONS="$SEASON"; fi
+fi
 EMPTY_POLICY="${EMPTY_POLICY:-ALL}"
 case "$EMPTY_POLICY" in ALL|ANY) ;; *) echo "FATAL: EMPTY_POLICY must be ALL or ANY" >&2; exit 2 ;; esac
 export RUN_ID="${GITHUB_RUN_ID:-manual-$(date -u +%Y%m%dT%H%M%SZ)}"

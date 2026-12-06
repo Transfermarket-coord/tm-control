@@ -14,6 +14,8 @@ MAX_SECS=$(( ( ${MAX_MINUTES:-320} - 10 ) * 60 ))
 COOLDOWN=${COMP_COOLDOWN_S:-30}
 COMPS_JSONL=".tm-control/competitions_raw.jsonl"
 CONSECUTIVE_FAIL_LIMIT=${CONSECUTIVE_FAIL_LIMIT:-3}
+# EMPTY (exit 0, no rows) is normal for dead competitions; only a long streak suggests blocking (fix 2026-12-06)
+EMPTY_STREAK_LIMIT=${EMPTY_STREAK_LIMIT:-15}
 RUN_ID=${GITHUB_RUN_ID:-manual-$(date -u +%Y%m%dT%H%M%SZ)}
 MANIFEST_LEDGER=".tm-partitions-${RUN_ID}.tsv"
 MANIFEST_PATH="data/_manifests/${ACCOUNT_ID}/${SEASON}/${RUN_ID}.json"
@@ -48,6 +50,7 @@ echo "Assigned: ${COUNT} competitions"
 IDX=0
 FAILS=0
 CONSECUTIVE_FAILS=0
+CONSECUTIVE_EMPTY=0
 
 for COMP in $COMPS; do
     IDX=$((IDX+1))
@@ -57,8 +60,9 @@ for COMP in $COMPS; do
         break
     fi
 
-    if (( CONSECUTIVE_FAILS >= CONSECUTIVE_FAIL_LIMIT )); then
+    if (( CONSECUTIVE_FAILS >= CONSECUTIVE_FAIL_LIMIT || CONSECUTIVE_EMPTY >= EMPTY_STREAK_LIMIT )); then
         REMAINING=$((COUNT - IDX + 1))
+        echo "  (streaks: failed=${CONSECUTIVE_FAILS} empty=${CONSECUTIVE_EMPTY})"
         echo "⚠ ${CONSECUTIVE_FAILS} consecutive failures → TM throttling suspected."
         echo "  Aborting at ${IDX}/${COUNT}, skipping ${REMAINING} remaining."
         break
@@ -101,6 +105,7 @@ sys.exit(1)
             printf '%s\tREADY\t%s\t%s\n' "$COMP" "$(sha256sum "${OUT_DIR}/games.jsonl" | awk '{print $1}')" "$(wc -l < "${OUT_DIR}/games.jsonl")" >> "$MANIFEST_LEDGER"
             GAMES_OK=1
             CONSECUTIVE_FAILS=0
+            CONSECUTIVE_EMPTY=0
         else
             rm -f "${OUT_DIR}/games.jsonl.tmp"
             rm -f "${OUT_DIR}/games.stderr.log"
@@ -108,7 +113,8 @@ sys.exit(1)
             printf '%s\tEMPTY\t\t0\n' "$COMP" >> "$MANIFEST_LEDGER"
             FAILS=$((FAILS+1))
             EMPTY_PARTITIONS=$((EMPTY_PARTITIONS+1))
-            CONSECUTIVE_FAILS=$((CONSECUTIVE_FAILS+1))
+            CONSECUTIVE_FAILS=0
+            CONSECUTIVE_EMPTY=$((CONSECUTIVE_EMPTY+1))
         fi
     else
         echo "  games: FAILED (exit non-zero)"
