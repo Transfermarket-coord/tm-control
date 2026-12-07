@@ -60,6 +60,13 @@ diag_line() {
         tail2=$(tail -2 "$st" 2>/dev/null | tr '\n\t' '  ' | cut -c1-200)
     fi
     printf '%s\t%s\t%s\t%s\t%s\t%s\n' "$1" "$2" "$3" "$bytes" "${flags:-none}" "${tail2:-}" >> "$DIAG_PATH"
+    # v4: full stderr (<=3000 bytes, redacted) so we can read the scraper stats table
+    ERR_PATH="${DIAG_PATH%.tsv}.err"
+    {
+        printf '=== %s %s exit=%s bytes=%s\n' "$1" "$2" "$3" "$bytes"
+        if [[ -f "$st" ]]; then head -c 3000 "$st" | sed -E 's/((token|key|secret|password|authorization)[=: ]+)[^ ]+/\1REDACTED/Ig'; fi
+        echo
+    } >> "$ERR_PATH"
 }
 
 IDX=0
