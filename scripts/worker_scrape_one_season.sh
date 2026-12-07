@@ -15,12 +15,16 @@ COOLDOWN=${COMP_COOLDOWN_S:-30}
 COMPS_JSONL=".tm-control/competitions_raw.jsonl"
 CONSECUTIVE_FAIL_LIMIT=${CONSECUTIVE_FAIL_LIMIT:-3}
 # EMPTY (exit 0, no rows) is normal for dead competitions; only a long streak suggests blocking (fix 2026-12-06)
-EMPTY_STREAK_LIMIT=${EMPTY_STREAK_LIMIT:-15}
+# 0 = never abort on EMPTY (v3 fix 2026-12-07: a 15-streak stopped every worker before in-season comps). Set >0 only to test.
+EMPTY_STREAK_LIMIT=${EMPTY_STREAK_LIMIT:-0}
 RUN_ID=${GITHUB_RUN_ID:-manual-$(date -u +%Y%m%dT%H%M%SZ)}
 MANIFEST_LEDGER=".tm-partitions-${RUN_ID}.tsv"
 MANIFEST_PATH="data/_manifests/${ACCOUNT_ID}/${SEASON}/${RUN_ID}.json"
 EMPTY_PARTITIONS=0
 rm -f "$MANIFEST_LEDGER"
+DIAG_PATH="data/_diag/${ACCOUNT_ID}/${RUN_ID}_${SEASON}.tsv"
+mkdir -p "$(dirname "$DIAG_PATH")"
+printf 'comp\tstatus\texit_code\tstderr_bytes\tstderr_flags\tstderr_tail\n' > "$DIAG_PATH"
 trap 'rm -f "$MANIFEST_LEDGER"' EXIT
 
 echo "=== daily scrape: account=${ACCOUNT_ID} season=${SEASON} ==="
@@ -47,6 +51,17 @@ fi
 COUNT=$(echo "$COMPS" | wc -w)
 echo "Assigned: ${COUNT} competitions"
 
+# diag_line comp status exit stderr_file : keep evidence before the stderr log is deleted (v3)
+diag_line() {
+    local st="$4" bytes=0 flags="" tail2=""
+    if [[ -f "$st" ]]; then
+        bytes=$(wc -c < "$st")
+        flags=$(grep -o -E '(response_status_count/[0-9]+: [0-9]+|finish_reason[^,}]*|item_scraped_count[^,}]*|\b(403|429|503)\b|[Cc]aptcha|[Bb]locked|Forbidden)' "$st" 2>/dev/null | sort | uniq -c | head -8 | tr '\n' ';' | tr '\t' ' ' | tr -s ' ')
+        tail2=$(tail -2 "$st" 2>/dev/null | tr '\n\t' '  ' | cut -c1-200)
+    fi
+    printf '%s\t%s\t%s\t%s\t%s\t%s\n' "$1" "$2" "$3" "$bytes" "${flags:-none}" "${tail2:-}" >> "$DIAG_PATH"
+}
+
 IDX=0
 FAILS=0
 CONSECUTIVE_FAILS=0
@@ -60,7 +75,7 @@ for COMP in $COMPS; do
         break
     fi
 
-    if (( CONSECUTIVE_FAILS >= CONSECUTIVE_FAIL_LIMIT || CONSECUTIVE_EMPTY >= EMPTY_STREAK_LIMIT )); then
+    if (( CONSECUTIVE_FAILS >= CONSECUTIVE_FAIL_LIMIT || (EMPTY_STREAK_LIMIT > 0 && CONSECUTIVE_EMPTY >= EMPTY_STREAK_LIMIT) )); then
         REMAINING=$((COUNT - IDX + 1))
         echo "  (streaks: failed=${CONSECUTIVE_FAILS} empty=${CONSECUTIVE_EMPTY})"
         echo "⚠ ${CONSECUTIVE_FAILS} consecutive failures → TM throttling suspected."
@@ -108,6 +123,8 @@ sys.exit(1)
             CONSECUTIVE_EMPTY=0
         else
             rm -f "${OUT_DIR}/games.jsonl.tmp"
+            diag_line "$COMP" EMPTY 0 "${OUT_DIR}/games.stderr.log"
+            echo "  diag: $(tail -1 "$DIAG_PATH" | cut -f4-5)"
             rm -f "${OUT_DIR}/games.stderr.log"
             echo "  games: EMPTY — refusing to treat an expected partition as successful"
             printf '%s\tEMPTY\t\t0\n' "$COMP" >> "$MANIFEST_LEDGER"
@@ -117,7 +134,10 @@ sys.exit(1)
             CONSECUTIVE_EMPTY=$((CONSECUTIVE_EMPTY+1))
         fi
     else
+        GRC=$?
         echo "  games: FAILED (exit non-zero)"
+        echo "  exit_code=${GRC}"
+        diag_line "$COMP" FAILED "$GRC" "${OUT_DIR}/games.stderr.log"
         tail -3 "${OUT_DIR}/games.stderr.log" 2>/dev/null | sed 's/^/    /'
         rm -f "${OUT_DIR}/games.jsonl.tmp"
         printf '%s\tFAILED\t\t0\n' "$COMP" >> "$MANIFEST_LEDGER"
