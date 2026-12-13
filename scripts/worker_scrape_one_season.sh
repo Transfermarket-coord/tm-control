@@ -125,6 +125,16 @@ print(v + (":FLAGS" if fl else ""))
     elif (( CANARY_SOFT == 0 && CANARY_HARD >= 1 )); then CANARY_STATE="blocked"
     else CANARY_STATE="inconclusive"; fi
     echo "canary_state=${CANARY_STATE}" >> "${GITHUB_OUTPUT:-/dev/null}"
+    # canary_early_push: publish the canary evidence now (GitHub runs only; never fatal)
+    if [[ -n "${GITHUB_ACTIONS:-}" && "${CANARY_EARLY_PUSH:-1}" == "1" && -f "$CANARY_LOG" ]]; then
+        (
+            git config user.name "tm${ACCOUNT_ID}-bot"; git config user.email "tm${ACCOUNT_ID}-bot@users.noreply.github.com"
+            git add -f "$CANARY_LOG"; [[ -f "${CANARY_LOG%.jsonl}.err" ]] && git add -f "${CANARY_LOG%.jsonl}.err"
+            git commit -q -m "canary: account ${ACCOUNT_ID} season ${SEASON} state=${CANARY_STATE} @ $(date -u +%H:%MZ)"
+            _ok=0; for _i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && { _ok=1; break; }; sleep 4; done
+            [[ "$_ok" == 1 ]]
+        ) || echo "  (early canary push failed - non-fatal)"
+    fi
     echo "  canary result: ${CANARY_STATE} (ok=${CANARY_OK} hard=${CANARY_HARD} soft=${CANARY_SOFT} tries=${CANARY_TRY})"
     if [[ "$CANARY_STATE" == "blocked" && "$CANARY_MODE" == "enforce" ]]; then
         echo "CANARY_BLOCKED: the scraper sees no usable Transfermarkt pages from this runner. Stopping now (no cooldown burn). See ${CANARY_LOG}" >&2
