@@ -115,7 +115,7 @@ print(v + (":FLAGS" if fl else ""))
         echo "  canary[${CC}] try ${CANARY_TRY}: ${CV}"
         case "$CV" in
             PASS|PASS:FLAGS) CANARY_OK=1; break ;;
-            EMPTY_PAGE*|REQ_FAILED*|NO_P1*|NO_FOOTER:FLAGS) CANARY_HARD=$((CANARY_HARD+1)) ;;
+            CHALLENGED*|EMPTY_PAGE*|REQ_FAILED*|NO_P1*|NO_FOOTER:FLAGS) CANARY_HARD=$((CANARY_HARD+1)) ;;
             *) CANARY_SOFT=$((CANARY_SOFT+1)) ;;
         esac
         sleep "${CANARY_RETRY_S:-45}"
