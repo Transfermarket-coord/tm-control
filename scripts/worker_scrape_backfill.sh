@@ -102,7 +102,7 @@ sys.exit(1)
 
         GAMES_OK=0
         if [[ ! -s "${OUT_DIR}/games.jsonl" ]]; then
-            if echo "$COMP_JSON" | docker run --rm -i "$DCARIBOU_IMAGE" \
+            if echo "$COMP_JSON" | docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" \
                  python -m tfmkt games -s "$SEASON" \
                  > "${OUT_DIR}/games.jsonl.tmp" 2> "${OUT_DIR}/games.stderr.log"; then
                 if [[ -s "${OUT_DIR}/games.jsonl.tmp" ]]; then
@@ -129,7 +129,7 @@ sys.exit(1)
 
         if (( GAMES_OK )) && [[ ! -s "${OUT_DIR}/game_lineups.jsonl" ]]; then
             if cat "${OUT_DIR}/games.jsonl" \
-               | docker run --rm -i "$DCARIBOU_IMAGE" \
+               | docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" \
                    python -m tfmkt game_lineups \
                    > "${OUT_DIR}/game_lineups.jsonl.tmp" 2> "${OUT_DIR}/lineups.stderr.log"; then
                 if [[ -s "${OUT_DIR}/game_lineups.jsonl.tmp" ]]; then

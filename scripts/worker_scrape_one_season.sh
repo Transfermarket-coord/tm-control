@@ -69,6 +69,69 @@ diag_line() {
     } >> "$ERR_PATH"
 }
 
+# ---- v5 canary: same http client as the scraper (runs in the scraper image). Fail-fast when blocked, fail-OPEN when unsure. ----
+CANARY_PY=".tm-control/scripts/tm_canary.py"
+CANARY_MODE="${CANARY_MODE:-enforce}"   # enforce | observe (log only) | off
+CANARY_LOG="data/_diag/${ACCOUNT_ID}/canary_${RUN_ID}_${SEASON}.jsonl"
+comp_json_for() {
+    python3 - "$1" "$COMPS_JSONL" <<'PYX'
+import json, sys
+want, path = sys.argv[1].upper(), sys.argv[2]
+for line in open(path):
+    line = line.strip()
+    if not line: continue
+    try: o = json.loads(line)
+    except Exception: continue
+    h = (o.get("href") or "").strip("/").split("/")
+    if h and h[-1].upper() == want:
+        print(line); break
+PYX
+}
+CANARY_STATE="skipped"
+if [[ "$CANARY_MODE" != "off" && -s "$CANARY_PY" ]]; then
+    EGRESS=$(curl -s -m 8 https://api.ipify.org 2>/dev/null | head -c 45 || true); EGRESS=${EGRESS:-unknown}
+    echo "canary: mode=${CANARY_MODE} egress=${EGRESS}"
+    CANARY_OK=0; CANARY_TRY=0; CANARY_HARD=0; CANARY_SOFT=0
+    for CC in ${CANARY_COMPS:-GB1 ES1 BRA1 MLS1 IT1 L1}; do
+        (( CANARY_TRY >= ${CANARY_TRIES:-3} )) && break
+        CJ=$(comp_json_for "$CC"); [[ -z "$CJ" ]] && continue
+        CANARY_TRY=$((CANARY_TRY+1))
+        COUT=$(echo "$CJ" | timeout 200 docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 -e CANARY_SEASON="$SEASON" \
+                 -v "$PWD/$CANARY_PY:/c.py:ro" --entrypoint python "$DCARIBOU_IMAGE" /c.py 2> "${CANARY_LOG%.jsonl}.err" | tail -n 1 || true)
+        CV=$(printf '%s' "$COUT" | python3 -c '
+import json, sys
+log, egress, n, comp = sys.argv[1:5]
+raw = sys.stdin.read().strip()
+try:
+    d = json.loads(raw)
+    v = str(d.get("verdict") or "NO_VERDICT")
+    fl = bool((d.get("p1") or {}).get("flags") or (d.get("p2") or {}).get("flags"))
+except Exception:
+    d, v, fl = {"raw": raw[:300]}, "UNPARSEABLE", False
+with open(log, "a") as f:
+    f.write(json.dumps({"egress": egress, "try": int(n), "canary_comp": comp, "result": d}, sort_keys=True) + "\n")
+print(v + (":FLAGS" if fl else ""))
+' "$CANARY_LOG" "$EGRESS" "$CANARY_TRY" "$CC" || echo UNPARSEABLE)
+        echo "  canary[${CC}] try ${CANARY_TRY}: ${CV}"
+        case "$CV" in
+            PASS|PASS:FLAGS) CANARY_OK=1; break ;;
+            EMPTY_PAGE*|REQ_FAILED*|NO_P1*|NO_FOOTER:FLAGS) CANARY_HARD=$((CANARY_HARD+1)) ;;
+            *) CANARY_SOFT=$((CANARY_SOFT+1)) ;;
+        esac
+        sleep "${CANARY_RETRY_S:-45}"
+    done
+    if (( CANARY_OK == 1 )); then CANARY_STATE="ok"
+    elif (( CANARY_TRY == 0 )); then CANARY_STATE="skipped"
+    elif (( CANARY_SOFT == 0 && CANARY_HARD >= 1 )); then CANARY_STATE="blocked"
+    else CANARY_STATE="inconclusive"; fi
+    echo "canary_state=${CANARY_STATE}" >> "${GITHUB_OUTPUT:-/dev/null}"
+    echo "  canary result: ${CANARY_STATE} (ok=${CANARY_OK} hard=${CANARY_HARD} soft=${CANARY_SOFT} tries=${CANARY_TRY})"
+    if [[ "$CANARY_STATE" == "blocked" && "$CANARY_MODE" == "enforce" ]]; then
+        echo "CANARY_BLOCKED: the scraper sees no usable Transfermarkt pages from this runner. Stopping now (no cooldown burn). See ${CANARY_LOG}" >&2
+        exit 1
+    fi
+fi
+
 IDX=0
 FAILS=0
 CONSECUTIVE_FAILS=0
@@ -117,7 +180,7 @@ sys.exit(1)
     fi
 
     GAMES_OK=0
-    if echo "$COMP_JSON" | docker run --rm -i "$DCARIBOU_IMAGE" \
+    if echo "$COMP_JSON" | docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" \
          python -m tfmkt games -s "$SEASON" \
          > "${OUT_DIR}/games.jsonl.tmp" 2> "${OUT_DIR}/games.stderr.log"; then
         if [[ -s "${OUT_DIR}/games.jsonl.tmp" ]]; then
@@ -202,7 +265,7 @@ PY
 
     if [[ -s "${OUT_DIR}/games_recent.jsonl" ]]; then
         if cat "${OUT_DIR}/games_recent.jsonl" \
-           | docker run --rm -i "$DCARIBOU_IMAGE" \
+           | docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" \
                python -m tfmkt game_lineups \
                > "${OUT_DIR}/game_lineups.jsonl.tmp" 2> "${OUT_DIR}/lineups.stderr.log"; then
             if [[ -s "${OUT_DIR}/game_lineups.jsonl.tmp" ]]; then

@@ -55,7 +55,7 @@ for COMP in $COMPS; do
     D="data/${COMP}/${LABEL}"; mkdir -p "$D"
     if fresh "$D/clubs.stamp" "$CLUB_FRESH" && [[ -s "$D/clubs.jsonl" ]]; then CLUBS_SKIP=$((CLUBS_SKIP+1)); continue; fi
     CJ=$(comp_json "$COMP"); [[ -z "$CJ" ]] && { echo "  clubs ${COMP}: not in competitions_raw - skip"; continue; }
-    if echo "$CJ" | docker run --rm -i "$DCARIBOU_IMAGE" python -m tfmkt clubs -s "$LABEL" > "$D/clubs.jsonl.tmp" 2> "$D/clubs.stderr.log"; then
+    if echo "$CJ" | docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" python -m tfmkt clubs -s "$LABEL" > "$D/clubs.jsonl.tmp" 2> "$D/clubs.stderr.log"; then
         if [[ -s "$D/clubs.jsonl.tmp" ]]; then
             mv "$D/clubs.jsonl.tmp" "$D/clubs.jsonl"; rm -f "$D/clubs.stderr.log"; date -u +%s > "$D/clubs.stamp"
             echo "  clubs ${COMP}: $(wc -l < "$D/clubs.jsonl") rows"; CLUBS_OK=$((CLUBS_OK+1)); CONSEC=0
@@ -96,7 +96,7 @@ PY
         (( $(left) <= 0 )) && { ABORT="budget"; break; }
         (( CONSEC >= FAIL_LIMIT )) && { ABORT="throttle"; break; }
         if fresh "$D/players/${CID}.stamp" "$PLAYER_FRESH" && [[ -s "$D/players/${CID}.jsonl" ]]; then PL_SKIP=$((PL_SKIP+1)); continue; fi
-        if docker run --rm -i "$DCARIBOU_IMAGE" python -m tfmkt players < "$CF" > "$D/players/${CID}.jsonl.tmp" 2> "$D/players/${CID}.stderr.log"; then
+        if docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" python -m tfmkt players < "$CF" > "$D/players/${CID}.jsonl.tmp" 2> "$D/players/${CID}.stderr.log"; then
             if [[ -s "$D/players/${CID}.jsonl.tmp" ]]; then
                 mv "$D/players/${CID}.jsonl.tmp" "$D/players/${CID}.jsonl"; rm -f "$D/players/${CID}.stderr.log"; date -u +%s > "$D/players/${CID}.stamp"
                 PL_OK=$((PL_OK+1)); CONSEC=0
