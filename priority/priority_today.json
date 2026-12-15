@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T03:00:02+00:00",
+ "generated_at": "2026-12-15T03:00:01+00:00",
  "season": 2026,
- "n": 158,
- "n_active": 100,
+ "n": 236,
+ "n_active": 178,
  "n_core": 58,
  "entries": [
   {
@@ -52,7 +52,7 @@
    "comp": "PO1",
    "label": 2026,
    "reason": "top",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-13"
   },
   {
    "rank": 8,
@@ -94,7 +94,7 @@
    "comp": "SC1",
    "label": 2026,
    "reason": "top",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-13"
   },
   {
    "rank": 14,
@@ -115,7 +115,7 @@
    "comp": "C1",
    "label": 2026,
    "reason": "top",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-13"
   },
   {
    "rank": 17,
@@ -129,14 +129,14 @@
    "comp": "GR1",
    "label": 2026,
    "reason": "top",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-13"
   },
   {
    "rank": 19,
    "comp": "PL1",
    "label": 2026,
    "reason": "top",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-13"
   },
   {
    "rank": 20,
@@ -154,958 +154,1504 @@
   },
   {
    "rank": 22,
-   "comp": "ALB1",
+   "comp": "A169",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-12"
+   "last_game": "2026-11-20"
   },
   {
    "rank": 23,
-   "comp": "ALG1",
+   "comp": "A2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-01"
+   "last_game": "2026-12-13"
   },
   {
    "rank": 24,
-   "comp": "AND1",
+   "comp": "ACL",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-06"
   },
   {
    "rank": 25,
-   "comp": "ARM1",
+   "comp": "ACL2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-09"
   },
   {
    "rank": 26,
-   "comp": "AUS1",
+   "comp": "ACLE",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-13"
+   "last_game": "2026-12-08"
   },
   {
    "rank": 27,
-   "comp": "AZ1",
+   "comp": "ALB1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
    "rank": 28,
-   "comp": "BGD1",
+   "comp": "ALB2",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-12"
   },
   {
    "rank": 29,
+   "comp": "ALG1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-01"
+  },
+  {
+   "rank": 30,
+   "comp": "AND1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 31,
+   "comp": "ARM1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 32,
+   "comp": "ARM2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-02"
+  },
+  {
+   "rank": 33,
+   "comp": "ASCC",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-10"
+  },
+  {
+   "rank": 34,
+   "comp": "AUS1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 35,
+   "comp": "AZ1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 36,
+   "comp": "BE2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 37,
+   "comp": "BE3A",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 38,
+   "comp": "BGD1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 39,
    "comp": "BOS1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
-   "rank": 30,
+   "rank": 40,
+   "comp": "BOS2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-22"
+  },
+  {
+   "rank": 41,
    "comp": "BSL1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-09"
+   "last_game": "2026-12-13"
   },
   {
-   "rank": 31,
+   "rank": 42,
    "comp": "BU1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-07"
   },
   {
-   "rank": 32,
+   "rank": 43,
+   "comp": "BU2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 44,
    "comp": "BZ1A",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-11-29"
   },
   {
-   "rank": 33,
+   "rank": 45,
+   "comp": "C2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 46,
+   "comp": "CAFC",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 47,
    "comp": "CCAC",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-07"
   },
   {
-   "rank": 34,
+   "rank": 48,
+   "comp": "CCC1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 49,
+   "comp": "CDR",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-03"
+  },
+  {
+   "rank": 50,
+   "comp": "CHPR",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-22"
+  },
+  {
+   "rank": 51,
+   "comp": "CIT",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-03"
+  },
+  {
+   "rank": 52,
    "comp": "CRPD",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-11-29"
   },
   {
-   "rank": 35,
+   "rank": 53,
    "comp": "CYP2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-13"
   },
   {
-   "rank": 36,
+   "rank": 54,
    "comp": "CZ3C",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-11-28"
   },
   {
-   "rank": 37,
+   "rank": 55,
    "comp": "DFB",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-02"
   },
   {
-   "rank": 38,
-   "comp": "EGY1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-10"
-  },
-  {
-   "rank": 39,
-   "comp": "ES2",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-13"
-  },
-  {
-   "rank": 40,
-   "comp": "ETP1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-06"
-  },
-  {
-   "rank": 41,
-   "comp": "GHPL",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-12"
-  },
-  {
-   "rank": 42,
-   "comp": "GI1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-06"
-  },
-  {
-   "rank": 43,
-   "comp": "GU1A",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-11-28"
-  },
-  {
-   "rank": 44,
-   "comp": "HGKG",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-13"
-  },
-  {
-   "rank": 45,
-   "comp": "HO1A",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-11-29"
-  },
-  {
-   "rank": 46,
-   "comp": "IN1L",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-13"
-  },
-  {
-   "rank": 47,
-   "comp": "IRN1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-12"
-  },
-  {
-   "rank": 48,
-   "comp": "IRQ1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-05"
-  },
-  {
-   "rank": 49,
-   "comp": "ISR1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-12"
-  },
-  {
-   "rank": 50,
-   "comp": "JAP1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-12"
-  },
-  {
-   "rank": 51,
-   "comp": "JAP3",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-12"
-  },
-  {
-   "rank": 52,
-   "comp": "JEMP",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-09"
-  },
-  {
-   "rank": 53,
-   "comp": "JPL1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-08"
-  },
-  {
-   "rank": 54,
-   "comp": "KHM1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-13"
-  },
-  {
-   "rank": 55,
-   "comp": "KO1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-12"
-  },
-  {
    "rank": 56,
-   "comp": "KR1",
+   "comp": "DK2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-06"
   },
   {
    "rank": 57,
-   "comp": "KR2",
+   "comp": "DK3O",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-06"
+   "last_game": "2026-11-15"
   },
   {
    "rank": 58,
-   "comp": "L3",
+   "comp": "DKP",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
    "rank": 59,
-   "comp": "LAO1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-12"
-  },
-  {
-   "rank": 60,
-   "comp": "LPL",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-11-29"
-  },
-  {
-   "rank": 61,
-   "comp": "LUX1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-09"
-  },
-  {
-   "rank": 62,
-   "comp": "MAR1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-12"
-  },
-  {
-   "rank": 63,
-   "comp": "MAZ1",
+   "comp": "E3G2",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
-   "rank": 64,
-   "comp": "MLD1",
+   "rank": 60,
+   "comp": "EGY1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-05"
+   "last_game": "2026-12-10"
+  },
+  {
+   "rank": 61,
+   "comp": "ES2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 62,
+   "comp": "ETP1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 63,
+   "comp": "FR2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 64,
+   "comp": "FR3",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
   },
   {
    "rank": 65,
-   "comp": "MNE1",
+   "comp": "GB3",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-04"
+   "last_game": "2026-12-12"
   },
   {
    "rank": 66,
-   "comp": "MO1N",
+   "comp": "GHPL",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-05"
+   "last_game": "2026-12-12"
   },
   {
    "rank": 67,
-   "comp": "MT1N",
+   "comp": "GI1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
    "rank": 68,
-   "comp": "MYA1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-03"
-  },
-  {
-   "rank": 69,
-   "comp": "MYS1",
+   "comp": "GRS2",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
-   "rank": 70,
-   "comp": "NC1A",
+   "rank": 69,
+   "comp": "GU1A",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-11-27"
+   "last_game": "2026-11-28"
+  },
+  {
+   "rank": 70,
+   "comp": "HGKG",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
   },
   {
    "rank": 71,
-   "comp": "NIR1",
+   "comp": "HK2L",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-06"
   },
   {
    "rank": 72,
-   "comp": "NPFL",
+   "comp": "HK3L",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-09"
+   "last_game": "2026-12-13"
   },
   {
    "rank": 73,
-   "comp": "OM1L",
+   "comp": "HO1A",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-05"
+   "last_game": "2026-11-29"
   },
   {
    "rank": 74,
-   "comp": "PL2",
+   "comp": "ILI2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-13"
   },
   {
    "rank": 75,
-   "comp": "PRA1",
+   "comp": "IN1L",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-11-24"
+   "last_game": "2026-12-13"
   },
   {
    "rank": 76,
-   "comp": "QSL",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-05"
-  },
-  {
-   "rank": 77,
-   "comp": "RO1",
+   "comp": "IRN1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-12"
   },
   {
-   "rank": 78,
-   "comp": "RUP",
+   "rank": 77,
+   "comp": "IRN2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-11-26"
+   "last_game": "2026-12-08"
+  },
+  {
+   "rank": 78,
+   "comp": "IRN3",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-10"
   },
   {
    "rank": 79,
-   "comp": "SA1",
+   "comp": "IRQ1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-12"
   },
   {
    "rank": 80,
-   "comp": "SEN1",
+   "comp": "ISR1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-06"
+   "last_game": "2026-12-12"
   },
   {
    "rank": 81,
-   "comp": "SER1",
+   "comp": "ISR2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-10"
+   "last_game": "2026-12-07"
   },
   {
    "rank": 82,
-   "comp": "SFA1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-09"
-  },
-  {
-   "rank": 83,
-   "comp": "SIN1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-11-29"
-  },
-  {
-   "rank": 84,
-   "comp": "SL1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-06"
-  },
-  {
-   "rank": 85,
-   "comp": "SL1A",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-11-22"
-  },
-  {
-   "rank": 86,
-   "comp": "SL2",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-12-02"
-  },
-  {
-   "rank": 87,
-   "comp": "SLO1",
+   "comp": "IT2",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
-   "rank": 88,
-   "comp": "SMR1",
+   "rank": 83,
+   "comp": "IT3B",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-02"
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 84,
+   "comp": "JAP1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 85,
+   "comp": "JAP2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 86,
+   "comp": "JAP3",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 87,
+   "comp": "JEMP",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-09"
+  },
+  {
+   "rank": 88,
+   "comp": "JPL1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
   },
   {
    "rank": 89,
-   "comp": "TFPL",
+   "comp": "KHM1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
    "rank": 90,
-   "comp": "THA1",
+   "comp": "KO1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-13"
+   "last_game": "2026-12-12"
   },
   {
    "rank": 91,
-   "comp": "TR3A",
+   "comp": "KR1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
    "rank": 92,
-   "comp": "TS1",
+   "comp": "KR2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-13"
+   "last_game": "2026-12-06"
   },
   {
    "rank": 93,
-   "comp": "TUN1",
+   "comp": "L2",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
    "rank": 94,
-   "comp": "UAE1",
+   "comp": "L3",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
    "rank": 95,
-   "comp": "UGL1",
+   "comp": "LAO1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 96,
+   "comp": "LPL",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-29"
+  },
+  {
+   "rank": 97,
+   "comp": "LUX1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-09"
+  },
+  {
+   "rank": 98,
+   "comp": "LUX2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 99,
+   "comp": "MAR1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 100,
+   "comp": "MAZ1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 101,
+   "comp": "MLD1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 102,
+   "comp": "MNE1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-09"
+  },
+  {
+   "rank": 103,
+   "comp": "MO1N",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-05"
+  },
+  {
+   "rank": 104,
+   "comp": "MT1N",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 105,
+   "comp": "MYA1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-03"
+  },
+  {
+   "rank": 106,
+   "comp": "MYS1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 107,
+   "comp": "NC1A",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-27"
+  },
+  {
+   "rank": 108,
+   "comp": "NIR1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 109,
+   "comp": "NIR2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-11"
+  },
+  {
+   "rank": 110,
+   "comp": "NIR3",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-28"
+  },
+  {
+   "rank": 111,
+   "comp": "NL2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-11"
+  },
+  {
+   "rank": 112,
+   "comp": "NPFL",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 113,
+   "comp": "NTD",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 114,
+   "comp": "OM1L",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-05"
+  },
+  {
+   "rank": 115,
+   "comp": "PL2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 116,
+   "comp": "PL2L",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-10"
   },
   {
-   "rank": 96,
+   "rank": 117,
+   "comp": "PO2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 118,
+   "comp": "POPO",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-22"
+  },
+  {
+   "rank": 119,
+   "comp": "POPU",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-09"
+  },
+  {
+   "rank": 120,
+   "comp": "PRA1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-24"
+  },
+  {
+   "rank": 121,
+   "comp": "PT3A",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 122,
+   "comp": "QSL",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-05"
+  },
+  {
+   "rank": 123,
+   "comp": "QU2L",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 124,
+   "comp": "RO1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 125,
+   "comp": "RO2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 126,
+   "comp": "RU2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 127,
+   "comp": "RUP",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-26"
+  },
+  {
+   "rank": 128,
+   "comp": "SA1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 129,
+   "comp": "SA2L",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-11"
+  },
+  {
+   "rank": 130,
+   "comp": "SC2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 131,
+   "comp": "SC3",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 132,
+   "comp": "SCC",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-03"
+  },
+  {
+   "rank": 133,
+   "comp": "SEN1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 134,
+   "comp": "SER1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-10"
+  },
+  {
+   "rank": 135,
+   "comp": "SFA",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-28"
+  },
+  {
+   "rank": 136,
+   "comp": "SFA1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-09"
+  },
+  {
+   "rank": 137,
+   "comp": "SIN1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-29"
+  },
+  {
+   "rank": 138,
+   "comp": "SK2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-16"
+  },
+  {
+   "rank": 139,
+   "comp": "SL1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 140,
+   "comp": "SL1A",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-22"
+  },
+  {
+   "rank": 141,
+   "comp": "SL2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-02"
+  },
+  {
+   "rank": 142,
+   "comp": "SLO1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 143,
+   "comp": "SMR1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-05"
+  },
+  {
+   "rank": 144,
+   "comp": "TFPL",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 145,
+   "comp": "THA1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 146,
+   "comp": "THA2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 147,
+   "comp": "TR2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 148,
+   "comp": "TR3A",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 149,
+   "comp": "TS1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 150,
+   "comp": "TS2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-29"
+  },
+  {
+   "rank": 151,
+   "comp": "TSP",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-02"
+  },
+  {
+   "rank": 152,
+   "comp": "TUN1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 153,
+   "comp": "UA3L",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-08"
+  },
+  {
+   "rank": 154,
+   "comp": "UAE1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 155,
+   "comp": "UCOL",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-10"
+  },
+  {
+   "rank": 156,
+   "comp": "UGL1",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 157,
+   "comp": "UKR2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-11"
+  },
+  {
+   "rank": 158,
    "comp": "UN2",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-11-30"
   },
   {
-   "rank": 97,
+   "rank": 159,
    "comp": "UNG1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
-   "rank": 98,
+   "rank": 160,
    "comp": "UNLA",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-11-17"
   },
   {
-   "rank": 99,
+   "rank": 161,
+   "comp": "UNLB",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-17"
+  },
+  {
+   "rank": 162,
+   "comp": "UNLC",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-11-16"
+  },
+  {
+   "rank": 163,
    "comp": "VIE1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-11"
+   "last_game": "2026-12-12"
   },
   {
-   "rank": 100,
+   "rank": 164,
    "comp": "WAL1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-09"
   },
   {
-   "rank": 101,
+   "rank": 165,
+   "comp": "WAL2",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-05"
+  },
+  {
+   "rank": 166,
+   "comp": "WRPO",
+   "label": 2026,
+   "reason": "active",
+   "last_game": "2026-12-04"
+  },
+  {
+   "rank": 167,
    "comp": "ZYP1",
    "label": 2026,
    "reason": "active",
    "last_game": "2026-12-13"
   },
   {
-   "rank": 102,
+   "rank": 168,
+   "comp": "AFCQ",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-11-17"
+  },
+  {
+   "rank": 169,
    "comp": "ARCA",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-02"
   },
   {
-   "rank": 103,
+   "rank": 170,
    "comp": "BO1A",
    "label": 2025,
    "reason": "active",
-   "last_game": "2026-12-12"
+   "last_game": "2026-12-13"
   },
   {
-   "rank": 104,
+   "rank": 171,
+   "comp": "BRA1",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-12-03"
+  },
+  {
+   "rank": 172,
    "comp": "BRA2",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-14"
   },
   {
-   "rank": 105,
+   "rank": 173,
    "comp": "BRC",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-06"
   },
   {
-   "rank": 106,
+   "rank": 174,
+   "comp": "CH1C",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-12-13"
+  },
+  {
+   "rank": 175,
+   "comp": "CHFA",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-12-06"
+  },
+  {
+   "rank": 176,
+   "comp": "CL2B",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-11-15"
+  },
+  {
+   "rank": 177,
    "comp": "CLI",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-28"
   },
   {
-   "rank": 107,
+   "rank": 178,
    "comp": "CLPD",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-06"
   },
   {
-   "rank": 108,
+   "rank": 179,
+   "comp": "CNLB",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-11-18"
+  },
+  {
+   "rank": 180,
    "comp": "CNNF",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-18"
   },
   {
-   "rank": 109,
+   "rank": 181,
    "comp": "COPO",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-18"
   },
   {
-   "rank": 110,
+   "rank": 182,
    "comp": "CS",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-21"
   },
   {
-   "rank": 111,
+   "rank": 183,
+   "comp": "ECUP",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-12-11"
+  },
+  {
+   "rank": 184,
    "comp": "GE1N",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-05"
   },
   {
-   "rank": 112,
+   "rank": 185,
+   "comp": "GEO2",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-12-04"
+  },
+  {
+   "rank": 186,
+   "comp": "GEP1",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-12-12"
+  },
+  {
+   "rank": 187,
+   "comp": "KOBU",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-12-10"
+  },
+  {
+   "rank": 188,
+   "comp": "LETP",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-11-20"
+  },
+  {
+   "rank": 189,
    "comp": "NO1",
    "label": 2025,
    "reason": "active",
-   "last_game": "2026-12-06"
+   "last_game": "2026-12-13"
   },
   {
-   "rank": 113,
+   "rank": 190,
    "comp": "RSK1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-06"
   },
   {
-   "rank": 114,
+   "rank": 191,
    "comp": "RSK2",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-29"
   },
   {
-   "rank": 115,
+   "rank": 192,
    "comp": "SAC1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-17"
   },
   {
-   "rank": 116,
+   "rank": 193,
    "comp": "SE1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-29"
   },
   {
-   "rank": 117,
+   "rank": 194,
+   "comp": "TAD1",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-11-27"
+  },
+  {
+   "rank": 195,
+   "comp": "UNLD",
+   "label": 2025,
+   "reason": "active",
+   "last_game": "2026-11-16"
+  },
+  {
+   "rank": 196,
    "comp": "UZ1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-03"
   },
   {
-   "rank": 118,
-   "comp": "UZ2L",
-   "label": 2025,
-   "reason": "active",
-   "last_game": "2026-11-09"
-  },
-  {
-   "rank": 119,
+   "rank": 197,
    "comp": "WER1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-29"
   },
   {
-   "rank": 120,
+   "rank": 198,
    "comp": "WER2",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-22"
   },
   {
-   "rank": 121,
+   "rank": 199,
    "comp": "ARG1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 122,
+   "rank": 200,
    "comp": "BH1L",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 123,
+   "rank": 201,
    "comp": "BO1A",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 124,
+   "rank": 202,
    "comp": "BRA1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 125,
+   "rank": 203,
    "comp": "CDN1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 126,
+   "rank": 204,
    "comp": "CLPD",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 127,
+   "rank": 205,
    "comp": "COLP",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 128,
+   "rank": 206,
    "comp": "COM1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 129,
+   "rank": 207,
    "comp": "CSL",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 130,
+   "rank": 208,
    "comp": "DOM1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 131,
+   "rank": 209,
    "comp": "EC1N",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 132,
+   "rank": 210,
    "comp": "EST1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 133,
+   "rank": 211,
    "comp": "FARO",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 134,
+   "rank": 212,
    "comp": "FI1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 135,
+   "rank": 213,
    "comp": "FIJ1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 136,
+   "rank": 214,
    "comp": "GE1N",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 137,
+   "rank": 215,
    "comp": "IR1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 138,
+   "rank": 216,
    "comp": "IS1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 139,
+   "rank": 217,
    "comp": "JO1L",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 140,
+   "rank": 218,
    "comp": "KAS1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 141,
+   "rank": 219,
    "comp": "KG1L",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 142,
+   "rank": 220,
    "comp": "LET1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 143,
+   "rank": 221,
    "comp": "LI1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 144,
+   "rank": 222,
    "comp": "MEX1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 145,
+   "rank": 223,
    "comp": "MLS1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 146,
+   "rank": 224,
    "comp": "NNL1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 147,
+   "rank": 225,
    "comp": "NO1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 148,
+   "rank": 226,
    "comp": "PN1C",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 149,
+   "rank": 227,
    "comp": "PR1A",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 150,
+   "rank": 228,
    "comp": "RSK1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 151,
+   "rank": 229,
    "comp": "SE1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 152,
+   "rank": 230,
    "comp": "TAD1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 153,
+   "rank": 231,
    "comp": "TDEA",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 154,
+   "rank": 232,
    "comp": "TLE1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 155,
+   "rank": 233,
    "comp": "URU1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 156,
+   "rank": 234,
    "comp": "UZ1",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 157,
+   "rank": 235,
    "comp": "VZ1A",
    "label": 2026,
    "reason": "core",
    "last_game": null
   },
   {
-   "rank": 158,
+   "rank": 236,
    "comp": "WER1",
    "label": 2026,
    "reason": "core",
