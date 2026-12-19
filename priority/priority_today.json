@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:00:02+00:00",
+ "generated_at": "2026-12-19T03:00:02+00:00",
  "season": 2026,
  "n": 236,
  "n_active": 178,
@@ -136,7 +136,7 @@
    "comp": "PL1",
    "label": 2026,
    "reason": "top",
-   "last_game": "2026-12-14"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 20,
@@ -234,7 +234,7 @@
    "comp": "ASCC",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-16"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 34,
@@ -248,7 +248,7 @@
    "comp": "AZ1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-14"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 36,
@@ -304,7 +304,7 @@
    "comp": "BU2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-06"
+   "last_game": "2026-12-07"
   },
   {
    "rank": 44,
@@ -346,7 +346,7 @@
    "comp": "CDR",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-16"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 50,
@@ -528,14 +528,14 @@
    "comp": "IN1L",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-16"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 76,
    "comp": "IRN1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-14"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 77,
@@ -829,7 +829,7 @@
    "comp": "POPO",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-16"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 119,
@@ -878,7 +878,7 @@
    "comp": "RO2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-13"
+   "last_game": "2026-12-15"
   },
   {
    "rank": 126,
@@ -899,7 +899,7 @@
    "comp": "SA1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-16"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 129,
@@ -1032,7 +1032,7 @@
    "comp": "TR2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-14"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 148,
@@ -1088,7 +1088,7 @@
    "comp": "UCOL",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-10"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 156,
@@ -1144,7 +1144,7 @@
    "comp": "VIE1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-13"
+   "last_game": "2026-12-17"
   },
   {
    "rank": 164,
