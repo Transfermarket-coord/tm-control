@@ -1,9 +1,8 @@
 {
- "generated_at": "2026-12-25T06:45:33+00:00",
+ "generated_at": "2026-12-25T07:43:22+00:00",
  "season": 2026,
- "n": 222,
+ "n": 228,
  "n_active": 168,
- "n_core": 54,
  "entries": [
   {
    "rank": 1,
@@ -1527,7 +1526,7 @@
   },
   {
    "rank": 191,
-   "comp": "COM1",
+   "comp": "COL1",
    "label": 2026,
    "reason": "core",
    "last_game": null,
@@ -1535,7 +1534,7 @@
   },
   {
    "rank": 192,
-   "comp": "DOM1",
+   "comp": "COM1",
    "label": 2026,
    "reason": "core",
    "last_game": null,
@@ -1543,15 +1542,15 @@
   },
   {
    "rank": 193,
-   "comp": "JO1L",
+   "comp": "D1AP",
    "label": 2026,
    "reason": "core",
    "last_game": null,
-   "class": "split"
+   "class": "unknown"
   },
   {
    "rank": 194,
-   "comp": "LIB1",
+   "comp": "DOM1",
    "label": 2026,
    "reason": "core",
    "last_game": null,
@@ -1559,7 +1558,7 @@
   },
   {
    "rank": 195,
-   "comp": "PFL1",
+   "comp": "JO1L",
    "label": 2026,
    "reason": "core",
    "last_game": null,
@@ -1567,6 +1566,54 @@
   },
   {
    "rank": 196,
+   "comp": "LIB1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 197,
+   "comp": "NZNL",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 198,
+   "comp": "PFL1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 199,
+   "comp": "PN1A",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 200,
+   "comp": "RWA1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 201,
+   "comp": "SR1L",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 202,
    "comp": "ARG1",
    "label": 2025,
    "reason": "core",
@@ -1574,7 +1621,7 @@
    "class": "calendar"
   },
   {
-   "rank": 197,
+   "rank": 203,
    "comp": "BH1L",
    "label": 2025,
    "reason": "core",
@@ -1582,7 +1629,7 @@
    "class": "calendar"
   },
   {
-   "rank": 198,
+   "rank": 204,
    "comp": "CDN1",
    "label": 2025,
    "reason": "core",
@@ -1590,7 +1637,7 @@
    "class": "calendar"
   },
   {
-   "rank": 199,
+   "rank": 205,
    "comp": "COLP",
    "label": 2025,
    "reason": "core",
@@ -1598,7 +1645,7 @@
    "class": "calendar"
   },
   {
-   "rank": 200,
+   "rank": 206,
    "comp": "CSL",
    "label": 2025,
    "reason": "core",
@@ -1606,7 +1653,7 @@
    "class": "calendar"
   },
   {
-   "rank": 201,
+   "rank": 207,
    "comp": "DO1P",
    "label": 2025,
    "reason": "core",
@@ -1614,7 +1661,7 @@
    "class": "calendar"
   },
   {
-   "rank": 202,
+   "rank": 208,
    "comp": "EC1N",
    "label": 2025,
    "reason": "core",
@@ -1622,7 +1669,7 @@
    "class": "calendar"
   },
   {
-   "rank": 203,
+   "rank": 209,
    "comp": "EST1",
    "label": 2025,
    "reason": "core",
@@ -1630,7 +1677,7 @@
    "class": "calendar"
   },
   {
-   "rank": 204,
+   "rank": 210,
    "comp": "FARO",
    "label": 2025,
    "reason": "core",
@@ -1638,7 +1685,7 @@
    "class": "calendar"
   },
   {
-   "rank": 205,
+   "rank": 211,
    "comp": "FI1",
    "label": 2025,
    "reason": "core",
@@ -1646,7 +1693,7 @@
    "class": "calendar"
   },
   {
-   "rank": 206,
+   "rank": 212,
    "comp": "FIJ1",
    "label": 2025,
    "reason": "core",
@@ -1654,7 +1701,7 @@
    "class": "calendar"
   },
   {
-   "rank": 207,
+   "rank": 213,
    "comp": "IND1",
    "label": 2025,
    "reason": "core",
@@ -1662,7 +1709,7 @@
    "class": "calendar"
   },
   {
-   "rank": 208,
+   "rank": 214,
    "comp": "IR1",
    "label": 2025,
    "reason": "core",
@@ -1670,7 +1717,7 @@
    "class": "calendar"
   },
   {
-   "rank": 209,
+   "rank": 215,
    "comp": "IS1",
    "label": 2025,
    "reason": "core",
@@ -1678,7 +1725,7 @@
    "class": "calendar"
   },
   {
-   "rank": 210,
+   "rank": 216,
    "comp": "KAS1",
    "label": 2025,
    "reason": "core",
@@ -1686,7 +1733,7 @@
    "class": "calendar"
   },
   {
-   "rank": 211,
+   "rank": 217,
    "comp": "KG1L",
    "label": 2025,
    "reason": "core",
@@ -1694,7 +1741,7 @@
    "class": "calendar"
   },
   {
-   "rank": 212,
+   "rank": 218,
    "comp": "LET1",
    "label": 2025,
    "reason": "core",
@@ -1702,7 +1749,7 @@
    "class": "calendar"
   },
   {
-   "rank": 213,
+   "rank": 219,
    "comp": "LI1",
    "label": 2025,
    "reason": "core",
@@ -1710,7 +1757,7 @@
    "class": "calendar"
   },
   {
-   "rank": 214,
+   "rank": 220,
    "comp": "MEX1",
    "label": 2025,
    "reason": "core",
@@ -1718,7 +1765,7 @@
    "class": "calendar"
   },
   {
-   "rank": 215,
+   "rank": 221,
    "comp": "MLS1",
    "label": 2025,
    "reason": "core",
@@ -1726,7 +1773,7 @@
    "class": "calendar"
   },
   {
-   "rank": 216,
+   "rank": 222,
    "comp": "NNL1",
    "label": 2025,
    "reason": "core",
@@ -1734,7 +1781,7 @@
    "class": "calendar"
   },
   {
-   "rank": 217,
+   "rank": 223,
    "comp": "PN1C",
    "label": 2025,
    "reason": "core",
@@ -1742,7 +1789,7 @@
    "class": "calendar"
   },
   {
-   "rank": 218,
+   "rank": 224,
    "comp": "PR1A",
    "label": 2025,
    "reason": "core",
@@ -1750,7 +1797,7 @@
    "class": "calendar"
   },
   {
-   "rank": 219,
+   "rank": 225,
    "comp": "TDEA",
    "label": 2025,
    "reason": "core",
@@ -1758,7 +1805,7 @@
    "class": "calendar"
   },
   {
-   "rank": 220,
+   "rank": 226,
    "comp": "TLE1",
    "label": 2025,
    "reason": "core",
@@ -1766,7 +1813,7 @@
    "class": "calendar"
   },
   {
-   "rank": 221,
+   "rank": 227,
    "comp": "URU1",
    "label": 2025,
    "reason": "core",
@@ -1774,7 +1821,7 @@
    "class": "calendar"
   },
   {
-   "rank": 222,
+   "rank": 228,
    "comp": "VZ1A",
    "label": 2025,
    "reason": "core",
