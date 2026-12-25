@@ -9,8 +9,10 @@ name: Weekly Discovery
 #   5. Commit + push to main (publicly readable by workers via raw.githubusercontent)
 
 on:
-  schedule:
-    - cron: '0 23 * * 6'   # Saturday 23:00 UTC
+  # 25 Dec 2026: schedule switched off. This job REPLACED competitions_raw.jsonl: on 5 Jul 2026 it dropped 93 competitions (FA Cup included) and nobody noticed for five months.
+  # New competitions are found every Monday on server 158 (tm_discovery_v2.sh), which can only add. Started by hand, this job now merges and never drops a line.
+  # schedule:
+  #   - cron: '0 23 * * 6'   # Saturday 23:00 UTC
   workflow_dispatch:
     inputs:
       force_regenerate_backfill:
@@ -64,11 +66,24 @@ jobs:
       - name: Discover active competitions
         run: |
           set -eo pipefail
+          cp competitions_raw.jsonl old_list.jsonl
           docker run --rm "$DCARIBOU_IMAGE" \
             python -m tfmkt confederations \
           | docker run --rm -i "$DCARIBOU_IMAGE" \
               python -m tfmkt competitions \
-          > competitions_raw.jsonl
+          > new_list.jsonl
+          python3 - <<'PY'
+          import json
+          def code(l): return (json.loads(l).get("href") or "").strip("/").split("/")[-1].upper()
+          old = [l.rstrip() for l in open("old_list.jsonl", encoding="utf-8") if l.strip()]
+          new = [l.rstrip() for l in open("new_list.jsonl", encoding="utf-8") if l.strip()]
+          assert len(new) >= 400, "the site listed only %d competitions, nothing changed" % len(new)
+          have = {code(l) for l in old}
+          add = [l for l in new if code(l) and code(l) not in have]
+          open("competitions_raw.jsonl", "w", encoding="utf-8").write("\n".join(old + add) + "\n")
+          print("listed %d, known %d, added %d, dropped 0" % (len(new), len(old), len(add)))
+          PY
+          rm -f old_list.jsonl new_list.jsonl
           wc -l competitions_raw.jsonl
 
       # ── Step 3 ── Build assignments.json from effective (quota-adjusted) config ──
