@@ -92,7 +92,11 @@
       "WMQ4",
       "MYC1",
       "SUC",
-      "MALS"
+      "MALS",
+      "A920",
+      "BE3V",
+      "VSCU",
+      "MALC"
     ],
     "2": [
       "19YL",
@@ -138,7 +142,11 @@
       "VPO1",
       "HKFA",
       "GISC",
-      "SCIN"
+      "SCIN",
+      "2SAM",
+      "ARLS",
+      "JOSC",
+      "IRL3"
     ],
     "3": [
       "AFCN",
@@ -179,7 +187,16 @@
       "ESCU",
       "ESTS",
       "SMRS",
-      "UZSC"
+      "UZSC",
+      "17GC",
+      "ASD2",
+      "ASD1",
+      "AF15",
+      "OF19",
+      "SAM2",
+      "TELK",
+      "LBSC",
+      "ANSC"
     ],
     "4": [
       "A2VI",
@@ -225,7 +242,11 @@
       "CPO1",
       "LAP1",
       "SASS",
-      "SPCS"
+      "SPCS",
+      "LE15",
+      "TUSC",
+      "NZNL",
+      "MDL2"
     ],
     "5": [
       "A2",
@@ -271,7 +292,11 @@
       "EGYP",
       "SINP",
       "SMP1",
-      "ROMS"
+      "ROMS",
+      "CAMC",
+      "SEN2",
+      "MXSC",
+      "MFCC"
     ],
     "6": [
       "A168",
@@ -318,7 +343,10 @@
       "ZYP1",
       "MNEC",
       "CSC2",
-      "AGSC"
+      "AGSC",
+      "RWA1",
+      "COL1",
+      "SR1L"
     ],
     "7": [
       "A1",
@@ -364,7 +392,11 @@
       "VEC1",
       "ANDP",
       "CSPC",
-      "SKKO"
+      "SKKO",
+      "USMX",
+      "UAE2",
+      "CO22",
+      "NC2A"
     ],
     "8": [
       "AC2Q",
@@ -409,7 +441,12 @@
       "KOP1",
       "UAEP",
       "ARSC",
-      "WRSP"
+      "WRSP",
+      "AG18",
+      "CFNC",
+      "IKSC",
+      "URP1",
+      "D1AP"
     ],
     "11": [
       "ACL2",
@@ -506,7 +543,11 @@
       "IND2",
       "GIRC",
       "GBCS",
-      "BGSC"
+      "BGSC",
+      "CFNB",
+      "A2SW",
+      "PYC1",
+      "PRSC"
     ],
     "13": [
       "ACEQ",
@@ -552,7 +593,10 @@
       "ML1P",
       "IRQC",
       "CYSC",
-      "UASC"
+      "UASC",
+      "JSJU",
+      "MAY2",
+      "BVC1"
     ],
     "14": [
       "17AC",
@@ -599,7 +643,9 @@
       "QEC1",
       "NMAP",
       "IRSC",
-      "TFL2"
+      "TFL2",
+      "MYSP",
+      "PN1A"
     ]
   },
   "note_20261225": "93 competitions lost in the discovery run of 2026-07-05 restored from commit 1c3cd18, CGB (EFL Cup) added; appended at the end of each list"

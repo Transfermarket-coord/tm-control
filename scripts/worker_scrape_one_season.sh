@@ -6,6 +6,9 @@
 #   - Everything else carried from v3 (set -e removed, date parser fixed,
 #     elapsed_min computed in bash, rate-limit cascade abort)
 
+# v6 changes (25 Dec 2026, audit): (1) output sorted by game_id: same content = same sha256, so the loader skips it  (2) one retry after a failed read, never after a
+#   block signal  (3) line-ups: one bad page no longer throws away all other games  (4) after 3 empty pages in a row, or a block signal, the canary runs again; blocked =
+#   stop (marker CANARY_BLOCKED, the lane rests)  (5) optional plan files written by the runner: plan/skip_<label>.txt, plan/lineups_todo.txt  (6) EMPTY is not counted as failed
 set -u
 
 START_EPOCH=$(date -u +%s)
@@ -48,8 +51,45 @@ if [[ -z "$COMPS" ]]; then
     exit 0
 fi
 
+# v6: skip plan (finished seasons are read every 14 days). Made by the planner on gs, checked by the runner. No file = read everything.
+SKIP_FILE=".tm-control/plan/skip_${SEASON}.txt"
+if [[ "${USE_SKIP_PLAN:-0}" == "1" && -s "$SKIP_FILE" ]]; then
+    ALL_N=$(echo "$COMPS" | wc -w)
+    COMPS=$(echo "$COMPS" | awk -v f="$SKIP_FILE" 'BEGIN{while((getline l < f) > 0){split(l, a, " "); if(a[1] != "") s[toupper(a[1])]=1}}{for(i=1;i<=NF;i++) if(!(toupper($i) in s)) printf "%s ", $i}')
+    echo "skip plan: ${ALL_N} assigned, $(echo "$COMPS" | wc -w) due today"
+    if [[ -z "${COMPS// /}" ]]; then
+        python3 - "$MANIFEST_PATH" "$ACCOUNT_ID" "$SEASON" <<'PYE'
+import datetime as dt, hashlib, json, os, sys
+out, acct, season = sys.argv[1], sys.argv[2], int(sys.argv[3])
+p = {"schema_version": 1, "account_id": acct, "season": season, "observed_at": dt.datetime.now(dt.timezone.utc).isoformat(), "partitions": []}
+p["manifest_sha256"] = hashlib.sha256(json.dumps(p, sort_keys=True, separators=(",", ":")).encode("utf-8")).hexdigest()
+os.makedirs(os.path.dirname(out), exist_ok=True)
+open(out, "w", encoding="utf-8").write(json.dumps(p, sort_keys=True, indent=2) + "\n")
+PYE
+        echo "=== done: 0/0 comps, 0 failed, 0 empty, line-ups 0/0, 0s (0min) ==="
+        exit 0
+    fi
+fi
+
 COUNT=$(echo "$COMPS" | wc -w)
 echo "Assigned: ${COUNT} competitions"
+
+# v6: same content = same bytes. The crawler prints games in random order; sorted by game_id an unchanged season keeps its sha256. "strict" drops cut lines.
+canon() {
+    python3 - "$1" "${2:-}" <<'PYC'
+import json, os, sys
+p, strict = sys.argv[1], sys.argv[2] == "strict"
+def gid(l):
+    try: g = json.loads(l).get("game_id")
+    except (ValueError, AttributeError): return None
+    return g if isinstance(g, int) and not isinstance(g, bool) else None
+with open(p, encoding="utf-8", errors="surrogateescape", newline="\n") as f: rows = [(gid(l), l.rstrip("\r\n")) for l in f if l.strip()]
+if strict: rows = [r for r in rows if r[0] is not None]
+rows = sorted(set(rows), key=lambda r: (r[0] is None, r[0] or 0, r[1]))
+with open(p + ".s", "w", encoding="utf-8", errors="surrogateescape", newline="\n") as f: f.writelines(l + "\n" for _, l in rows)
+os.replace(p + ".s", p)
+PYC
+}
 
 # diag_line comp status exit stderr_file : keep evidence before the stderr log is deleted (v3)
 diag_line() {
@@ -142,6 +182,24 @@ print(v + (":FLAGS" if fl else ""))
     fi
 fi
 
+# v6: is the site refusing us in the middle of a run? Same canary as at the start, two tries. Returns 0 when blocked.
+blocked_now() {
+    local i v="none"
+    [[ "$CANARY_MODE" == "off" || ! -s "$CANARY_PY" ]] && return 1
+    for i in 1 2; do
+        v=$(comp_json_for GB1 | timeout 200 docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 -e CANARY_SEASON="$SEASON" \
+              -v "$PWD/$CANARY_PY:/c.py:ro" --entrypoint python "$DCARIBOU_IMAGE" /c.py 2>/dev/null | tail -n 1 \
+            | python3 -c 'import json, sys
+try: print(json.loads(sys.stdin.read()).get("verdict"))
+except Exception: print("UNPARSEABLE")')
+        echo "  mid-run canary try ${i}: ${v}"
+        [[ "$v" == "PASS" ]] && return 1
+        (( i == 1 )) && sleep "${CANARY_RETRY_S:-45}"
+    done
+    case "$v" in CHALLENGED|EMPTY_PAGE|REQ_FAILED|NO_P1) return 0 ;; *) return 1 ;; esac
+}
+BLOCKED_MID=0; LU_WANT=0; LU_GOT=0
+
 IDX=0
 FAILS=0
 CONSECUTIVE_FAILS=0
@@ -189,11 +247,21 @@ sys.exit(1)
         continue
     fi
 
-    GAMES_OK=0
-    if echo "$COMP_JSON" | docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" \
-         python -m tfmkt games -s "$SEASON" \
-         > "${OUT_DIR}/games.jsonl.tmp" 2> "${OUT_DIR}/games.stderr.log"; then
+    GAMES_OK=0; GRC=1; SIGNAL=0
+    for TRY in 1 2; do   # v6: a single HTTP 502 used to cost the whole competition for a day
+        T_TRY=$(date -u +%s)
+        echo "$COMP_JSON" | docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" \
+             python -m tfmkt games -s "$SEASON" \
+             > "${OUT_DIR}/games.jsonl.tmp" 2> "${OUT_DIR}/games.stderr.log"
+        GRC=$?
+        (( GRC == 0 )) && break
+        if grep -aqE 'status code: (202|403|405|429)' "${OUT_DIR}/games.stderr.log"; then SIGNAL=1; echo "  games: block signal (exit ${GRC}), no retry"; break; fi
+        if (( TRY == 2 || $(date -u +%s) - T_TRY > 600 )); then break; fi
+        echo "  games: attempt 1 failed (exit ${GRC}), one retry in ${RETRY_S:-60}s"; sleep "${RETRY_S:-60}"
+    done
+    if (( GRC == 0 )); then
         if [[ -s "${OUT_DIR}/games.jsonl.tmp" ]]; then
+            canon "${OUT_DIR}/games.jsonl.tmp"
             mv "${OUT_DIR}/games.jsonl.tmp" "${OUT_DIR}/games.jsonl"
             rm -f "${OUT_DIR}/games.stderr.log"
             echo "  games: $(wc -l < "${OUT_DIR}/games.jsonl") rows"
@@ -208,13 +276,12 @@ sys.exit(1)
             rm -f "${OUT_DIR}/games.stderr.log"
             echo "  games: EMPTY — refusing to treat an expected partition as successful"
             printf '%s\tEMPTY\t\t0\n' "$COMP" >> "$MANIFEST_LEDGER"
-            FAILS=$((FAILS+1))
             EMPTY_PARTITIONS=$((EMPTY_PARTITIONS+1))
             CONSECUTIVE_FAILS=0
             CONSECUTIVE_EMPTY=$((CONSECUTIVE_EMPTY+1))
+            if (( CONSECUTIVE_EMPTY % 3 == 0 )) && blocked_now; then BLOCKED_MID=1; fi
         fi
     else
-        GRC=$?
         echo "  games: FAILED (exit non-zero)"
         echo "  exit_code=${GRC}"
         diag_line "$COMP" FAILED "$GRC" "${OUT_DIR}/games.stderr.log"
@@ -223,6 +290,12 @@ sys.exit(1)
         printf '%s\tFAILED\t\t0\n' "$COMP" >> "$MANIFEST_LEDGER"
         FAILS=$((FAILS+1))
         CONSECUTIVE_FAILS=$((CONSECUTIVE_FAILS+1))
+        if (( SIGNAL == 1 )) && blocked_now; then BLOCKED_MID=1; fi
+    fi
+
+    if (( BLOCKED_MID == 1 )); then
+        echo "CANARY_BLOCKED: the site refuses this address in the middle of the run (after ${IDX}/${COUNT}). Stopping now, the lane rests." >&2
+        break
     fi
 
     if (( GAMES_OK == 0 )); then
@@ -231,10 +304,15 @@ sys.exit(1)
     fi
 
     # Recent games filter (last 7 days, 'Day, DD/MM/YY' format)
-    python3 - <<'PY' "${OUT_DIR}/games.jsonl" "${OUT_DIR}/games_recent.jsonl"
+    python3 - <<'PY' "${OUT_DIR}/games.jsonl" "${OUT_DIR}/games_recent.jsonl" ".tm-control/plan/lineups_todo.txt"
 import json, sys, datetime as dt
 
 src, dst = sys.argv[1], sys.argv[2]
+try:    # v6: games that have no line-up in the database yet, whatever their date (list from the planner)
+    todo = {int(x) for x in open(sys.argv[3]).read().split()}
+except (OSError, ValueError):
+    todo = set()
+n_todo  = 0
 today   = dt.datetime.now(dt.timezone.utc).date()
 cutoff  = today - dt.timedelta(days=7)
 ceiling = today + dt.timedelta(days=1)
@@ -265,32 +343,36 @@ with open(src) as f:
         gd = parse_tm(g.get("date", ""))
         if gd and cutoff <= gd <= ceiling:
             recent.append(line)
+        elif g.get("game_id") in todo:
+            recent.append(line); n_todo += 1
 
 with open(dst, "w") as f:
     f.write("\n".join(recent))
     if recent: f.write("\n")
 
-print(f"  recent: {len(recent)} of {total}")
+print(f"  recent: {len(recent) - n_todo} of {total}" + (f" + {n_todo} older without line-up" if n_todo else ""))
 PY
 
     if [[ -s "${OUT_DIR}/games_recent.jsonl" ]]; then
-        if cat "${OUT_DIR}/games_recent.jsonl" \
-           | docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" \
-               python -m tfmkt game_lineups \
-               > "${OUT_DIR}/game_lineups.jsonl.tmp" 2> "${OUT_DIR}/lineups.stderr.log"; then
-            if [[ -s "${OUT_DIR}/game_lineups.jsonl.tmp" ]]; then
-                mv "${OUT_DIR}/game_lineups.jsonl.tmp" "${OUT_DIR}/game_lineups.jsonl"
-                rm -f "${OUT_DIR}/lineups.stderr.log"
-                echo "  lineups: $(wc -l < "${OUT_DIR}/game_lineups.jsonl") rows"
-            else
-                rm -f "${OUT_DIR}/game_lineups.jsonl.tmp"
-                echo "  lineups: EMPTY"
-                tail -3 "${OUT_DIR}/lineups.stderr.log" 2>/dev/null | sed 's/^/    /'
-            fi
+        WANT=$(grep -c . "${OUT_DIR}/games_recent.jsonl")
+        docker run --rm -i -e CRAWLEE_MAX_USED_CPU_RATIO=1.0 -e CRAWLEE_MAX_USED_MEMORY_RATIO=1.0 "$DCARIBOU_IMAGE" python -m tfmkt game_lineups \
+            < "${OUT_DIR}/games_recent.jsonl" > "${OUT_DIR}/game_lineups.jsonl.tmp" 2> "${OUT_DIR}/lineups.stderr.log"
+        LRC=$?
+        canon "${OUT_DIR}/game_lineups.jsonl.tmp" strict
+        GOT=$(grep -c . "${OUT_DIR}/game_lineups.jsonl.tmp"); LU_WANT=$((LU_WANT+WANT)); LU_GOT=$((LU_GOT+GOT))
+        if (( GOT > 0 )); then
+            mv "${OUT_DIR}/game_lineups.jsonl.tmp" "${OUT_DIR}/game_lineups.jsonl"
+            if (( GOT >= WANT )); then echo "  lineups: ${GOT} rows"
+            else echo "  lineups: PARTIAL ${GOT} of ${WANT} (exit ${LRC})"; diag_line "$COMP" LINEUPS_PARTIAL "$LRC" "${OUT_DIR}/lineups.stderr.log"; fi
         else
-            echo "  lineups: failed"
             rm -f "${OUT_DIR}/game_lineups.jsonl.tmp"
+            echo "  lineups: failed (0 of ${WANT}, exit ${LRC})"; diag_line "$COMP" LINEUPS_FAILED "$LRC" "${OUT_DIR}/lineups.stderr.log"
         fi
+        if grep -aqE 'status code: (202|403|405|429)' "${OUT_DIR}/lineups.stderr.log" && blocked_now; then
+            echo "CANARY_BLOCKED: the site refuses this address in the middle of the run (line-ups of ${COMP}). Stopping now, the lane rests." >&2
+            rm -f "${OUT_DIR}/lineups.stderr.log" "${OUT_DIR}/games_recent.jsonl"; BLOCKED_MID=1; break
+        fi
+        rm -f "${OUT_DIR}/lineups.stderr.log"
     fi
     rm -f "${OUT_DIR}/games_recent.jsonl"
 
@@ -301,7 +383,7 @@ FINAL_ELAPSED=$(( $(date -u +%s) - START_EPOCH ))
 ELAPSED_MIN=$(( (FINAL_ELAPSED + 59) / 60 ))
 
 echo ""
-echo "=== done: ${IDX}/${COUNT} comps, ${FAILS} failed, ${FINAL_ELAPSED}s (${ELAPSED_MIN}min) ==="
+echo "=== done: ${IDX}/${COUNT} comps, ${FAILS} failed, ${EMPTY_PARTITIONS} empty, line-ups ${LU_GOT}/${LU_WANT}, ${FINAL_ELAPSED}s (${ELAPSED_MIN}min) ==="
 echo "elapsed_min=${ELAPSED_MIN}" >> "${GITHUB_OUTPUT:-/dev/null}"
 
 python3 .tm-control/scripts/build_partition_manifest.py \
@@ -310,8 +392,8 @@ python3 .tm-control/scripts/build_partition_manifest.py \
 MANIFEST_RC=$?
 echo "partition_manifest=${MANIFEST_PATH}" >> "${GITHUB_OUTPUT:-/dev/null}"
 
-if (( FAILS > 0 || EMPTY_PARTITIONS > 0 || MANIFEST_RC != 0 )); then
-    echo "FAILED: ${FAILS} failed or empty expected partitions; manifest=${MANIFEST_PATH}" >&2
+if (( FAILS > 0 || EMPTY_PARTITIONS > 0 || MANIFEST_RC != 0 || BLOCKED_MID == 1 )); then
+    echo "NOT_CLEAN: ${FAILS} failed, ${EMPTY_PARTITIONS} empty, blocked=${BLOCKED_MID}; manifest=${MANIFEST_PATH}" >&2
     exit 1
 fi
 
