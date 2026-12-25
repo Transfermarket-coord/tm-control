@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T06:22:07+00:00",
+ "generated_at": "2026-12-25T06:45:33+00:00",
  "season": 2026,
- "n": 216,
+ "n": 222,
  "n_active": 168,
- "n_core": 48,
+ "n_core": 54,
  "entries": [
   {
    "rank": 1,
@@ -87,6 +87,22 @@
   },
   {
    "rank": 11,
+   "comp": "FAC",
+   "label": 2026,
+   "reason": "top",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 12,
+   "comp": "CGB",
+   "label": 2026,
+   "reason": "top",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 13,
    "comp": "TR1",
    "label": 2026,
    "reason": "top",
@@ -94,7 +110,7 @@
    "class": "split"
   },
   {
-   "rank": 12,
+   "rank": 14,
    "comp": "BE1",
    "label": 2026,
    "reason": "top",
@@ -102,7 +118,7 @@
    "class": "split"
   },
   {
-   "rank": 13,
+   "rank": 15,
    "comp": "SC1",
    "label": 2026,
    "reason": "top",
@@ -110,7 +126,7 @@
    "class": "split"
   },
   {
-   "rank": 14,
+   "rank": 16,
    "comp": "RU1",
    "label": 2026,
    "reason": "top",
@@ -118,7 +134,7 @@
    "class": "split"
   },
   {
-   "rank": 15,
+   "rank": 17,
    "comp": "A1",
    "label": 2026,
    "reason": "top",
@@ -126,7 +142,7 @@
    "class": "split"
   },
   {
-   "rank": 16,
+   "rank": 18,
    "comp": "C1",
    "label": 2026,
    "reason": "top",
@@ -134,7 +150,7 @@
    "class": "split"
   },
   {
-   "rank": 17,
+   "rank": 19,
    "comp": "DK1",
    "label": 2026,
    "reason": "top",
@@ -142,7 +158,7 @@
    "class": "split"
   },
   {
-   "rank": 18,
+   "rank": 20,
    "comp": "GR1",
    "label": 2026,
    "reason": "top",
@@ -150,7 +166,7 @@
    "class": "split"
   },
   {
-   "rank": 19,
+   "rank": 21,
    "comp": "PL1",
    "label": 2026,
    "reason": "top",
@@ -158,7 +174,7 @@
    "class": "split"
   },
   {
-   "rank": 20,
+   "rank": 22,
    "comp": "UKR1",
    "label": 2026,
    "reason": "top",
@@ -166,7 +182,7 @@
    "class": "split"
   },
   {
-   "rank": 21,
+   "rank": 23,
    "comp": "19YL",
    "label": 2026,
    "reason": "active",
@@ -174,7 +190,7 @@
    "class": "split"
   },
   {
-   "rank": 22,
+   "rank": 24,
    "comp": "A169",
    "label": 2026,
    "reason": "active",
@@ -182,7 +198,7 @@
    "class": "split"
   },
   {
-   "rank": 23,
+   "rank": 25,
    "comp": "A2",
    "label": 2026,
    "reason": "active",
@@ -190,7 +206,7 @@
    "class": "split"
   },
   {
-   "rank": 24,
+   "rank": 26,
    "comp": "ACL",
    "label": 2026,
    "reason": "active",
@@ -198,7 +214,7 @@
    "class": "split"
   },
   {
-   "rank": 25,
+   "rank": 27,
    "comp": "ACL2",
    "label": 2026,
    "reason": "active",
@@ -206,7 +222,7 @@
    "class": "split"
   },
   {
-   "rank": 26,
+   "rank": 28,
    "comp": "ACLE",
    "label": 2026,
    "reason": "active",
@@ -214,7 +230,7 @@
    "class": "split"
   },
   {
-   "rank": 27,
+   "rank": 29,
    "comp": "ALB1",
    "label": 2026,
    "reason": "active",
@@ -222,7 +238,7 @@
    "class": "split"
   },
   {
-   "rank": 28,
+   "rank": 30,
    "comp": "ALB2",
    "label": 2026,
    "reason": "active",
@@ -230,7 +246,7 @@
    "class": "split"
   },
   {
-   "rank": 29,
+   "rank": 31,
    "comp": "ALG1",
    "label": 2026,
    "reason": "active",
@@ -238,7 +254,7 @@
    "class": "split"
   },
   {
-   "rank": 30,
+   "rank": 32,
    "comp": "AND1",
    "label": 2026,
    "reason": "active",
@@ -246,7 +262,7 @@
    "class": "split"
   },
   {
-   "rank": 31,
+   "rank": 33,
    "comp": "ARM1",
    "label": 2026,
    "reason": "active",
@@ -254,7 +270,7 @@
    "class": "split"
   },
   {
-   "rank": 32,
+   "rank": 34,
    "comp": "ARM2",
    "label": 2026,
    "reason": "active",
@@ -262,7 +278,7 @@
    "class": "split"
   },
   {
-   "rank": 33,
+   "rank": 35,
    "comp": "ASCC",
    "label": 2026,
    "reason": "active",
@@ -270,7 +286,7 @@
    "class": "split"
   },
   {
-   "rank": 34,
+   "rank": 36,
    "comp": "AUS1",
    "label": 2026,
    "reason": "active",
@@ -278,7 +294,7 @@
    "class": "split"
   },
   {
-   "rank": 35,
+   "rank": 37,
    "comp": "AZ1",
    "label": 2026,
    "reason": "active",
@@ -286,7 +302,7 @@
    "class": "split"
   },
   {
-   "rank": 36,
+   "rank": 38,
    "comp": "BE2",
    "label": 2026,
    "reason": "active",
@@ -294,7 +310,7 @@
    "class": "split"
   },
   {
-   "rank": 37,
+   "rank": 39,
    "comp": "BE3A",
    "label": 2026,
    "reason": "active",
@@ -302,7 +318,7 @@
    "class": "split"
   },
   {
-   "rank": 38,
+   "rank": 40,
    "comp": "BGD1",
    "label": 2026,
    "reason": "active",
@@ -310,7 +326,7 @@
    "class": "split"
   },
   {
-   "rank": 39,
+   "rank": 41,
    "comp": "BOS1",
    "label": 2026,
    "reason": "active",
@@ -318,7 +334,7 @@
    "class": "split"
   },
   {
-   "rank": 40,
+   "rank": 42,
    "comp": "BOS2",
    "label": 2026,
    "reason": "active",
@@ -326,7 +342,7 @@
    "class": "split"
   },
   {
-   "rank": 41,
+   "rank": 43,
    "comp": "BSL1",
    "label": 2026,
    "reason": "active",
@@ -334,7 +350,7 @@
    "class": "split"
   },
   {
-   "rank": 42,
+   "rank": 44,
    "comp": "BU1",
    "label": 2026,
    "reason": "active",
@@ -342,7 +358,7 @@
    "class": "split"
   },
   {
-   "rank": 43,
+   "rank": 45,
    "comp": "BU2",
    "label": 2026,
    "reason": "active",
@@ -350,7 +366,7 @@
    "class": "split"
   },
   {
-   "rank": 44,
+   "rank": 46,
    "comp": "BZ1A",
    "label": 2026,
    "reason": "active",
@@ -358,7 +374,7 @@
    "class": "split"
   },
   {
-   "rank": 45,
+   "rank": 47,
    "comp": "C2",
    "label": 2026,
    "reason": "active",
@@ -366,7 +382,7 @@
    "class": "split"
   },
   {
-   "rank": 46,
+   "rank": 48,
    "comp": "CAFC",
    "label": 2026,
    "reason": "active",
@@ -374,7 +390,7 @@
    "class": "split"
   },
   {
-   "rank": 47,
+   "rank": 49,
    "comp": "CCAC",
    "label": 2026,
    "reason": "active",
@@ -382,7 +398,7 @@
    "class": "split"
   },
   {
-   "rank": 48,
+   "rank": 50,
    "comp": "CCC1",
    "label": 2026,
    "reason": "active",
@@ -390,7 +406,7 @@
    "class": "split"
   },
   {
-   "rank": 49,
+   "rank": 51,
    "comp": "CDR",
    "label": 2026,
    "reason": "active",
@@ -398,7 +414,7 @@
    "class": "split"
   },
   {
-   "rank": 50,
+   "rank": 52,
    "comp": "CHPR",
    "label": 2026,
    "reason": "active",
@@ -406,7 +422,7 @@
    "class": "split"
   },
   {
-   "rank": 51,
+   "rank": 53,
    "comp": "CIT",
    "label": 2026,
    "reason": "active",
@@ -414,7 +430,7 @@
    "class": "split"
   },
   {
-   "rank": 52,
+   "rank": 54,
    "comp": "CRPD",
    "label": 2026,
    "reason": "active",
@@ -422,7 +438,7 @@
    "class": "split"
   },
   {
-   "rank": 53,
+   "rank": 55,
    "comp": "CYP2",
    "label": 2026,
    "reason": "active",
@@ -430,7 +446,7 @@
    "class": "split"
   },
   {
-   "rank": 54,
+   "rank": 56,
    "comp": "CZ3C",
    "label": 2026,
    "reason": "active",
@@ -438,7 +454,7 @@
    "class": "split"
   },
   {
-   "rank": 55,
+   "rank": 57,
    "comp": "DFB",
    "label": 2026,
    "reason": "active",
@@ -446,7 +462,7 @@
    "class": "split"
   },
   {
-   "rank": 56,
+   "rank": 58,
    "comp": "DK2",
    "label": 2026,
    "reason": "active",
@@ -454,7 +470,7 @@
    "class": "split"
   },
   {
-   "rank": 57,
+   "rank": 59,
    "comp": "DKP",
    "label": 2026,
    "reason": "active",
@@ -462,7 +478,7 @@
    "class": "split"
   },
   {
-   "rank": 58,
+   "rank": 60,
    "comp": "E3G2",
    "label": 2026,
    "reason": "active",
@@ -470,7 +486,7 @@
    "class": "split"
   },
   {
-   "rank": 59,
+   "rank": 61,
    "comp": "EGY1",
    "label": 2026,
    "reason": "active",
@@ -478,7 +494,7 @@
    "class": "split"
   },
   {
-   "rank": 60,
+   "rank": 62,
    "comp": "ES2",
    "label": 2026,
    "reason": "active",
@@ -486,7 +502,7 @@
    "class": "split"
   },
   {
-   "rank": 61,
+   "rank": 63,
    "comp": "ETP1",
    "label": 2026,
    "reason": "active",
@@ -494,7 +510,7 @@
    "class": "split"
   },
   {
-   "rank": 62,
+   "rank": 64,
    "comp": "FR2",
    "label": 2026,
    "reason": "active",
@@ -502,7 +518,7 @@
    "class": "split"
   },
   {
-   "rank": 63,
+   "rank": 65,
    "comp": "FR3",
    "label": 2026,
    "reason": "active",
@@ -510,7 +526,7 @@
    "class": "split"
   },
   {
-   "rank": 64,
+   "rank": 66,
    "comp": "GB3",
    "label": 2026,
    "reason": "active",
@@ -518,7 +534,7 @@
    "class": "split"
   },
   {
-   "rank": 65,
+   "rank": 67,
    "comp": "GHPL",
    "label": 2026,
    "reason": "active",
@@ -526,7 +542,7 @@
    "class": "split"
   },
   {
-   "rank": 66,
+   "rank": 68,
    "comp": "GI1",
    "label": 2026,
    "reason": "active",
@@ -534,7 +550,7 @@
    "class": "split"
   },
   {
-   "rank": 67,
+   "rank": 69,
    "comp": "GRS2",
    "label": 2026,
    "reason": "active",
@@ -542,7 +558,7 @@
    "class": "split"
   },
   {
-   "rank": 68,
+   "rank": 70,
    "comp": "GU1A",
    "label": 2026,
    "reason": "active",
@@ -550,7 +566,7 @@
    "class": "split"
   },
   {
-   "rank": 69,
+   "rank": 71,
    "comp": "HGKG",
    "label": 2026,
    "reason": "active",
@@ -558,7 +574,7 @@
    "class": "split"
   },
   {
-   "rank": 70,
+   "rank": 72,
    "comp": "HK2L",
    "label": 2026,
    "reason": "active",
@@ -566,7 +582,7 @@
    "class": "split"
   },
   {
-   "rank": 71,
+   "rank": 73,
    "comp": "HK3L",
    "label": 2026,
    "reason": "active",
@@ -574,7 +590,7 @@
    "class": "split"
   },
   {
-   "rank": 72,
+   "rank": 74,
    "comp": "HO1A",
    "label": 2026,
    "reason": "active",
@@ -582,7 +598,7 @@
    "class": "split"
   },
   {
-   "rank": 73,
+   "rank": 75,
    "comp": "ILI2",
    "label": 2026,
    "reason": "active",
@@ -590,7 +606,7 @@
    "class": "split"
   },
   {
-   "rank": 74,
+   "rank": 76,
    "comp": "IN1L",
    "label": 2026,
    "reason": "active",
@@ -598,7 +614,7 @@
    "class": "split"
   },
   {
-   "rank": 75,
+   "rank": 77,
    "comp": "IRN1",
    "label": 2026,
    "reason": "active",
@@ -606,7 +622,7 @@
    "class": "split"
   },
   {
-   "rank": 76,
+   "rank": 78,
    "comp": "IRN2",
    "label": 2026,
    "reason": "active",
@@ -614,7 +630,7 @@
    "class": "split"
   },
   {
-   "rank": 77,
+   "rank": 79,
    "comp": "IRN3",
    "label": 2026,
    "reason": "active",
@@ -622,7 +638,7 @@
    "class": "split"
   },
   {
-   "rank": 78,
+   "rank": 80,
    "comp": "IRQ1",
    "label": 2026,
    "reason": "active",
@@ -630,7 +646,7 @@
    "class": "split"
   },
   {
-   "rank": 79,
+   "rank": 81,
    "comp": "ISR1",
    "label": 2026,
    "reason": "active",
@@ -638,7 +654,7 @@
    "class": "split"
   },
   {
-   "rank": 80,
+   "rank": 82,
    "comp": "ISR2",
    "label": 2026,
    "reason": "active",
@@ -646,7 +662,7 @@
    "class": "split"
   },
   {
-   "rank": 81,
+   "rank": 83,
    "comp": "IT2",
    "label": 2026,
    "reason": "active",
@@ -654,7 +670,7 @@
    "class": "split"
   },
   {
-   "rank": 82,
+   "rank": 84,
    "comp": "IT3B",
    "label": 2026,
    "reason": "active",
@@ -662,7 +678,7 @@
    "class": "split"
   },
   {
-   "rank": 83,
+   "rank": 85,
    "comp": "JAP1",
    "label": 2026,
    "reason": "active",
@@ -670,7 +686,7 @@
    "class": "split"
   },
   {
-   "rank": 84,
+   "rank": 86,
    "comp": "JAP2",
    "label": 2026,
    "reason": "active",
@@ -678,7 +694,7 @@
    "class": "split"
   },
   {
-   "rank": 85,
+   "rank": 87,
    "comp": "JAP3",
    "label": 2026,
    "reason": "active",
@@ -686,7 +702,7 @@
    "class": "split"
   },
   {
-   "rank": 86,
+   "rank": 88,
    "comp": "JEMP",
    "label": 2026,
    "reason": "active",
@@ -694,7 +710,7 @@
    "class": "split"
   },
   {
-   "rank": 87,
+   "rank": 89,
    "comp": "JPL1",
    "label": 2026,
    "reason": "active",
@@ -702,7 +718,7 @@
    "class": "split"
   },
   {
-   "rank": 88,
+   "rank": 90,
    "comp": "KHM1",
    "label": 2026,
    "reason": "active",
@@ -710,7 +726,7 @@
    "class": "split"
   },
   {
-   "rank": 89,
+   "rank": 91,
    "comp": "KO1",
    "label": 2026,
    "reason": "active",
@@ -718,7 +734,7 @@
    "class": "split"
   },
   {
-   "rank": 90,
+   "rank": 92,
    "comp": "KR1",
    "label": 2026,
    "reason": "active",
@@ -726,7 +742,7 @@
    "class": "split"
   },
   {
-   "rank": 91,
+   "rank": 93,
    "comp": "KR2",
    "label": 2026,
    "reason": "active",
@@ -734,7 +750,7 @@
    "class": "split"
   },
   {
-   "rank": 92,
+   "rank": 94,
    "comp": "L2",
    "label": 2026,
    "reason": "active",
@@ -742,7 +758,7 @@
    "class": "split"
   },
   {
-   "rank": 93,
+   "rank": 95,
    "comp": "L3",
    "label": 2026,
    "reason": "active",
@@ -750,7 +766,7 @@
    "class": "split"
   },
   {
-   "rank": 94,
+   "rank": 96,
    "comp": "LAO1",
    "label": 2026,
    "reason": "active",
@@ -758,7 +774,7 @@
    "class": "split"
   },
   {
-   "rank": 95,
+   "rank": 97,
    "comp": "LPL",
    "label": 2026,
    "reason": "active",
@@ -766,7 +782,7 @@
    "class": "split"
   },
   {
-   "rank": 96,
+   "rank": 98,
    "comp": "LUX1",
    "label": 2026,
    "reason": "active",
@@ -774,7 +790,7 @@
    "class": "split"
   },
   {
-   "rank": 97,
+   "rank": 99,
    "comp": "LUX2",
    "label": 2026,
    "reason": "active",
@@ -782,7 +798,7 @@
    "class": "split"
   },
   {
-   "rank": 98,
+   "rank": 100,
    "comp": "MAR1",
    "label": 2026,
    "reason": "active",
@@ -790,7 +806,7 @@
    "class": "split"
   },
   {
-   "rank": 99,
+   "rank": 101,
    "comp": "MAZ1",
    "label": 2026,
    "reason": "active",
@@ -798,7 +814,7 @@
    "class": "split"
   },
   {
-   "rank": 100,
+   "rank": 102,
    "comp": "MLD1",
    "label": 2026,
    "reason": "active",
@@ -806,7 +822,7 @@
    "class": "split"
   },
   {
-   "rank": 101,
+   "rank": 103,
    "comp": "MNE1",
    "label": 2026,
    "reason": "active",
@@ -814,7 +830,7 @@
    "class": "split"
   },
   {
-   "rank": 102,
+   "rank": 104,
    "comp": "MO1N",
    "label": 2026,
    "reason": "active",
@@ -822,7 +838,7 @@
    "class": "split"
   },
   {
-   "rank": 103,
+   "rank": 105,
    "comp": "MT1N",
    "label": 2026,
    "reason": "active",
@@ -830,7 +846,7 @@
    "class": "split"
   },
   {
-   "rank": 104,
+   "rank": 106,
    "comp": "MYA1",
    "label": 2026,
    "reason": "active",
@@ -838,7 +854,7 @@
    "class": "split"
   },
   {
-   "rank": 105,
+   "rank": 107,
    "comp": "MYS1",
    "label": 2026,
    "reason": "active",
@@ -846,7 +862,7 @@
    "class": "split"
   },
   {
-   "rank": 106,
+   "rank": 108,
    "comp": "NC1A",
    "label": 2026,
    "reason": "active",
@@ -854,7 +870,7 @@
    "class": "split"
   },
   {
-   "rank": 107,
+   "rank": 109,
    "comp": "NIR1",
    "label": 2026,
    "reason": "active",
@@ -862,7 +878,7 @@
    "class": "split"
   },
   {
-   "rank": 108,
+   "rank": 110,
    "comp": "NIR2",
    "label": 2026,
    "reason": "active",
@@ -870,7 +886,7 @@
    "class": "split"
   },
   {
-   "rank": 109,
+   "rank": 111,
    "comp": "NIR3",
    "label": 2026,
    "reason": "active",
@@ -878,7 +894,7 @@
    "class": "split"
   },
   {
-   "rank": 110,
+   "rank": 112,
    "comp": "NL2",
    "label": 2026,
    "reason": "active",
@@ -886,7 +902,7 @@
    "class": "split"
   },
   {
-   "rank": 111,
+   "rank": 113,
    "comp": "NPFL",
    "label": 2026,
    "reason": "active",
@@ -894,7 +910,7 @@
    "class": "split"
   },
   {
-   "rank": 112,
+   "rank": 114,
    "comp": "NTD",
    "label": 2026,
    "reason": "active",
@@ -902,7 +918,7 @@
    "class": "split"
   },
   {
-   "rank": 113,
+   "rank": 115,
    "comp": "OM1L",
    "label": 2026,
    "reason": "active",
@@ -910,7 +926,7 @@
    "class": "split"
   },
   {
-   "rank": 114,
+   "rank": 116,
    "comp": "PL2",
    "label": 2026,
    "reason": "active",
@@ -918,7 +934,7 @@
    "class": "split"
   },
   {
-   "rank": 115,
+   "rank": 117,
    "comp": "PL2L",
    "label": 2026,
    "reason": "active",
@@ -926,7 +942,7 @@
    "class": "split"
   },
   {
-   "rank": 116,
+   "rank": 118,
    "comp": "PO2",
    "label": 2026,
    "reason": "active",
@@ -934,7 +950,7 @@
    "class": "split"
   },
   {
-   "rank": 117,
+   "rank": 119,
    "comp": "POPO",
    "label": 2026,
    "reason": "active",
@@ -942,7 +958,7 @@
    "class": "split"
   },
   {
-   "rank": 118,
+   "rank": 120,
    "comp": "POPU",
    "label": 2026,
    "reason": "active",
@@ -950,7 +966,7 @@
    "class": "split"
   },
   {
-   "rank": 119,
+   "rank": 121,
    "comp": "PRA1",
    "label": 2026,
    "reason": "active",
@@ -958,7 +974,7 @@
    "class": "split"
   },
   {
-   "rank": 120,
+   "rank": 122,
    "comp": "PT3A",
    "label": 2026,
    "reason": "active",
@@ -966,7 +982,7 @@
    "class": "split"
   },
   {
-   "rank": 121,
+   "rank": 123,
    "comp": "QSL",
    "label": 2026,
    "reason": "active",
@@ -974,7 +990,7 @@
    "class": "split"
   },
   {
-   "rank": 122,
+   "rank": 124,
    "comp": "QU2L",
    "label": 2026,
    "reason": "active",
@@ -982,7 +998,7 @@
    "class": "split"
   },
   {
-   "rank": 123,
+   "rank": 125,
    "comp": "RO1",
    "label": 2026,
    "reason": "active",
@@ -990,7 +1006,7 @@
    "class": "split"
   },
   {
-   "rank": 124,
+   "rank": 126,
    "comp": "RO2",
    "label": 2026,
    "reason": "active",
@@ -998,7 +1014,7 @@
    "class": "split"
   },
   {
-   "rank": 125,
+   "rank": 127,
    "comp": "RU2",
    "label": 2026,
    "reason": "active",
@@ -1006,7 +1022,7 @@
    "class": "split"
   },
   {
-   "rank": 126,
+   "rank": 128,
    "comp": "RUP",
    "label": 2026,
    "reason": "active",
@@ -1014,7 +1030,7 @@
    "class": "split"
   },
   {
-   "rank": 127,
+   "rank": 129,
    "comp": "SA1",
    "label": 2026,
    "reason": "active",
@@ -1022,7 +1038,7 @@
    "class": "split"
   },
   {
-   "rank": 128,
+   "rank": 130,
    "comp": "SA2L",
    "label": 2026,
    "reason": "active",
@@ -1030,7 +1046,7 @@
    "class": "split"
   },
   {
-   "rank": 129,
+   "rank": 131,
    "comp": "SC2",
    "label": 2026,
    "reason": "active",
@@ -1038,7 +1054,7 @@
    "class": "split"
   },
   {
-   "rank": 130,
+   "rank": 132,
    "comp": "SC3",
    "label": 2026,
    "reason": "active",
@@ -1046,7 +1062,7 @@
    "class": "split"
   },
   {
-   "rank": 131,
+   "rank": 133,
    "comp": "SCC",
    "label": 2026,
    "reason": "active",
@@ -1054,7 +1070,7 @@
    "class": "split"
   },
   {
-   "rank": 132,
+   "rank": 134,
    "comp": "SCI",
    "label": 2026,
    "reason": "active",
@@ -1062,7 +1078,7 @@
    "class": "split"
   },
   {
-   "rank": 133,
+   "rank": 135,
    "comp": "SEN1",
    "label": 2026,
    "reason": "active",
@@ -1070,7 +1086,7 @@
    "class": "split"
   },
   {
-   "rank": 134,
+   "rank": 136,
    "comp": "SER1",
    "label": 2026,
    "reason": "active",
@@ -1078,7 +1094,7 @@
    "class": "split"
   },
   {
-   "rank": 135,
+   "rank": 137,
    "comp": "SFA",
    "label": 2026,
    "reason": "active",
@@ -1086,7 +1102,7 @@
    "class": "split"
   },
   {
-   "rank": 136,
+   "rank": 138,
    "comp": "SFA1",
    "label": 2026,
    "reason": "active",
@@ -1094,7 +1110,7 @@
    "class": "split"
   },
   {
-   "rank": 137,
+   "rank": 139,
    "comp": "SIN1",
    "label": 2026,
    "reason": "active",
@@ -1102,7 +1118,7 @@
    "class": "split"
   },
   {
-   "rank": 138,
+   "rank": 140,
    "comp": "SL1",
    "label": 2026,
    "reason": "active",
@@ -1110,7 +1126,7 @@
    "class": "split"
   },
   {
-   "rank": 139,
+   "rank": 141,
    "comp": "SL1A",
    "label": 2026,
    "reason": "active",
@@ -1118,7 +1134,7 @@
    "class": "split"
   },
   {
-   "rank": 140,
+   "rank": 142,
    "comp": "SL2",
    "label": 2026,
    "reason": "active",
@@ -1126,7 +1142,7 @@
    "class": "split"
   },
   {
-   "rank": 141,
+   "rank": 143,
    "comp": "SLO1",
    "label": 2026,
    "reason": "active",
@@ -1134,7 +1150,7 @@
    "class": "split"
   },
   {
-   "rank": 142,
+   "rank": 144,
    "comp": "SMR1",
    "label": 2026,
    "reason": "active",
@@ -1142,7 +1158,7 @@
    "class": "split"
   },
   {
-   "rank": 143,
+   "rank": 145,
    "comp": "TFPL",
    "label": 2026,
    "reason": "active",
@@ -1150,7 +1166,7 @@
    "class": "split"
   },
   {
-   "rank": 144,
+   "rank": 146,
    "comp": "THA1",
    "label": 2026,
    "reason": "active",
@@ -1158,7 +1174,7 @@
    "class": "split"
   },
   {
-   "rank": 145,
+   "rank": 147,
    "comp": "THA2",
    "label": 2026,
    "reason": "active",
@@ -1166,7 +1182,7 @@
    "class": "split"
   },
   {
-   "rank": 146,
+   "rank": 148,
    "comp": "TR2",
    "label": 2026,
    "reason": "active",
@@ -1174,7 +1190,7 @@
    "class": "split"
   },
   {
-   "rank": 147,
+   "rank": 149,
    "comp": "TR3A",
    "label": 2026,
    "reason": "active",
@@ -1182,7 +1198,7 @@
    "class": "split"
   },
   {
-   "rank": 148,
+   "rank": 150,
    "comp": "TS1",
    "label": 2026,
    "reason": "active",
@@ -1190,7 +1206,7 @@
    "class": "split"
   },
   {
-   "rank": 149,
+   "rank": 151,
    "comp": "TS2",
    "label": 2026,
    "reason": "active",
@@ -1198,7 +1214,7 @@
    "class": "split"
   },
   {
-   "rank": 150,
+   "rank": 152,
    "comp": "TSP",
    "label": 2026,
    "reason": "active",
@@ -1206,7 +1222,7 @@
    "class": "split"
   },
   {
-   "rank": 151,
+   "rank": 153,
    "comp": "TUN1",
    "label": 2026,
    "reason": "active",
@@ -1214,7 +1230,7 @@
    "class": "split"
   },
   {
-   "rank": 152,
+   "rank": 154,
    "comp": "UA3L",
    "label": 2026,
    "reason": "active",
@@ -1222,7 +1238,7 @@
    "class": "split"
   },
   {
-   "rank": 153,
+   "rank": 155,
    "comp": "UAE1",
    "label": 2026,
    "reason": "active",
@@ -1230,7 +1246,7 @@
    "class": "split"
   },
   {
-   "rank": 154,
+   "rank": 156,
    "comp": "UCOL",
    "label": 2026,
    "reason": "active",
@@ -1238,7 +1254,7 @@
    "class": "split"
   },
   {
-   "rank": 155,
+   "rank": 157,
    "comp": "UGL1",
    "label": 2026,
    "reason": "active",
@@ -1246,7 +1262,7 @@
    "class": "split"
   },
   {
-   "rank": 156,
+   "rank": 158,
    "comp": "UKR2",
    "label": 2026,
    "reason": "active",
@@ -1254,7 +1270,7 @@
    "class": "split"
   },
   {
-   "rank": 157,
+   "rank": 159,
    "comp": "UN2",
    "label": 2026,
    "reason": "active",
@@ -1262,7 +1278,7 @@
    "class": "split"
   },
   {
-   "rank": 158,
+   "rank": 160,
    "comp": "UNG1",
    "label": 2026,
    "reason": "active",
@@ -1270,7 +1286,7 @@
    "class": "split"
   },
   {
-   "rank": 159,
+   "rank": 161,
    "comp": "VIE1",
    "label": 2026,
    "reason": "active",
@@ -1278,7 +1294,7 @@
    "class": "split"
   },
   {
-   "rank": 160,
+   "rank": 162,
    "comp": "WAL1",
    "label": 2026,
    "reason": "active",
@@ -1286,7 +1302,7 @@
    "class": "split"
   },
   {
-   "rank": 161,
+   "rank": 163,
    "comp": "WAL2",
    "label": 2026,
    "reason": "active",
@@ -1294,7 +1310,7 @@
    "class": "split"
   },
   {
-   "rank": 162,
+   "rank": 164,
    "comp": "WRPO",
    "label": 2026,
    "reason": "active",
@@ -1302,7 +1318,7 @@
    "class": "split"
   },
   {
-   "rank": 163,
+   "rank": 165,
    "comp": "ZYP1",
    "label": 2026,
    "reason": "active",
@@ -1310,7 +1326,7 @@
    "class": "split"
   },
   {
-   "rank": 164,
+   "rank": 166,
    "comp": "ARCA",
    "label": 2025,
    "reason": "active",
@@ -1318,7 +1334,7 @@
    "class": "calendar"
   },
   {
-   "rank": 165,
+   "rank": 167,
    "comp": "BO1A",
    "label": 2025,
    "reason": "active",
@@ -1326,7 +1342,7 @@
    "class": "calendar"
   },
   {
-   "rank": 166,
+   "rank": 168,
    "comp": "BRA1",
    "label": 2025,
    "reason": "active",
@@ -1334,7 +1350,7 @@
    "class": "calendar"
   },
   {
-   "rank": 167,
+   "rank": 169,
    "comp": "BRC",
    "label": 2025,
    "reason": "active",
@@ -1342,7 +1358,7 @@
    "class": "calendar"
   },
   {
-   "rank": 168,
+   "rank": 170,
    "comp": "CH1C",
    "label": 2025,
    "reason": "active",
@@ -1350,7 +1366,7 @@
    "class": "calendar"
   },
   {
-   "rank": 169,
+   "rank": 171,
    "comp": "CHFA",
    "label": 2025,
    "reason": "active",
@@ -1358,7 +1374,7 @@
    "class": "calendar"
   },
   {
-   "rank": 170,
+   "rank": 172,
    "comp": "CLI",
    "label": 2025,
    "reason": "active",
@@ -1366,7 +1382,7 @@
    "class": "calendar"
   },
   {
-   "rank": 171,
+   "rank": 173,
    "comp": "CLPD",
    "label": 2025,
    "reason": "active",
@@ -1374,7 +1390,7 @@
    "class": "calendar"
   },
   {
-   "rank": 172,
+   "rank": 174,
    "comp": "COPO",
    "label": 2025,
    "reason": "active",
@@ -1382,7 +1398,7 @@
    "class": "calendar"
   },
   {
-   "rank": 173,
+   "rank": 175,
    "comp": "CS",
    "label": 2025,
    "reason": "active",
@@ -1390,7 +1406,7 @@
    "class": "calendar"
   },
   {
-   "rank": 174,
+   "rank": 176,
    "comp": "ECUP",
    "label": 2025,
    "reason": "active",
@@ -1398,7 +1414,7 @@
    "class": "calendar"
   },
   {
-   "rank": 175,
+   "rank": 177,
    "comp": "GE1N",
    "label": 2025,
    "reason": "active",
@@ -1406,7 +1422,7 @@
    "class": "calendar"
   },
   {
-   "rank": 176,
+   "rank": 178,
    "comp": "GEO2",
    "label": 2025,
    "reason": "active",
@@ -1414,7 +1430,7 @@
    "class": "calendar"
   },
   {
-   "rank": 177,
+   "rank": 179,
    "comp": "GEP1",
    "label": 2025,
    "reason": "active",
@@ -1422,7 +1438,7 @@
    "class": "split"
   },
   {
-   "rank": 178,
+   "rank": 180,
    "comp": "JEMP",
    "label": 2025,
    "reason": "active",
@@ -1430,7 +1446,7 @@
    "class": "split"
   },
   {
-   "rank": 179,
+   "rank": 181,
    "comp": "KOBU",
    "label": 2025,
    "reason": "active",
@@ -1438,7 +1454,7 @@
    "class": "calendar"
   },
   {
-   "rank": 180,
+   "rank": 182,
    "comp": "LETP",
    "label": 2025,
    "reason": "active",
@@ -1446,7 +1462,7 @@
    "class": "calendar"
   },
   {
-   "rank": 181,
+   "rank": 183,
    "comp": "NO1",
    "label": 2025,
    "reason": "active",
@@ -1454,7 +1470,7 @@
    "class": "calendar"
   },
   {
-   "rank": 182,
+   "rank": 184,
    "comp": "RSK1",
    "label": 2025,
    "reason": "active",
@@ -1462,7 +1478,7 @@
    "class": "calendar"
   },
   {
-   "rank": 183,
+   "rank": 185,
    "comp": "RSK2",
    "label": 2025,
    "reason": "active",
@@ -1470,7 +1486,7 @@
    "class": "calendar"
   },
   {
-   "rank": 184,
+   "rank": 186,
    "comp": "SE1",
    "label": 2025,
    "reason": "active",
@@ -1478,7 +1494,7 @@
    "class": "calendar"
   },
   {
-   "rank": 185,
+   "rank": 187,
    "comp": "TAD1",
    "label": 2025,
    "reason": "active",
@@ -1486,7 +1502,7 @@
    "class": "calendar"
   },
   {
-   "rank": 186,
+   "rank": 188,
    "comp": "UZ1",
    "label": 2025,
    "reason": "active",
@@ -1494,7 +1510,7 @@
    "class": "calendar"
   },
   {
-   "rank": 187,
+   "rank": 189,
    "comp": "WER1",
    "label": 2025,
    "reason": "active",
@@ -1502,7 +1518,7 @@
    "class": "calendar"
   },
   {
-   "rank": 188,
+   "rank": 190,
    "comp": "WER2",
    "label": 2025,
    "reason": "active",
@@ -1510,7 +1526,7 @@
    "class": "calendar"
   },
   {
-   "rank": 189,
+   "rank": 191,
    "comp": "COM1",
    "label": 2026,
    "reason": "core",
@@ -1518,7 +1534,7 @@
    "class": "split"
   },
   {
-   "rank": 190,
+   "rank": 192,
    "comp": "DOM1",
    "label": 2026,
    "reason": "core",
@@ -1526,7 +1542,7 @@
    "class": "split"
   },
   {
-   "rank": 191,
+   "rank": 193,
    "comp": "JO1L",
    "label": 2026,
    "reason": "core",
@@ -1534,7 +1550,23 @@
    "class": "split"
   },
   {
-   "rank": 192,
+   "rank": 194,
+   "comp": "LIB1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 195,
+   "comp": "PFL1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 196,
    "comp": "ARG1",
    "label": 2025,
    "reason": "core",
@@ -1542,7 +1574,7 @@
    "class": "calendar"
   },
   {
-   "rank": 193,
+   "rank": 197,
    "comp": "BH1L",
    "label": 2025,
    "reason": "core",
@@ -1550,7 +1582,7 @@
    "class": "calendar"
   },
   {
-   "rank": 194,
+   "rank": 198,
    "comp": "CDN1",
    "label": 2025,
    "reason": "core",
@@ -1558,7 +1590,7 @@
    "class": "calendar"
   },
   {
-   "rank": 195,
+   "rank": 199,
    "comp": "COLP",
    "label": 2025,
    "reason": "core",
@@ -1566,7 +1598,7 @@
    "class": "calendar"
   },
   {
-   "rank": 196,
+   "rank": 200,
    "comp": "CSL",
    "label": 2025,
    "reason": "core",
@@ -1574,40 +1606,8 @@
    "class": "calendar"
   },
   {
-   "rank": 197,
-   "comp": "EC1N",
-   "label": 2025,
-   "reason": "core",
-   "last_game": null,
-   "class": "calendar"
-  },
-  {
-   "rank": 198,
-   "comp": "EST1",
-   "label": 2025,
-   "reason": "core",
-   "last_game": null,
-   "class": "calendar"
-  },
-  {
-   "rank": 199,
-   "comp": "FARO",
-   "label": 2025,
-   "reason": "core",
-   "last_game": null,
-   "class": "calendar"
-  },
-  {
-   "rank": 200,
-   "comp": "FI1",
-   "label": 2025,
-   "reason": "core",
-   "last_game": null,
-   "class": "calendar"
-  },
-  {
    "rank": 201,
-   "comp": "FIJ1",
+   "comp": "DO1P",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1615,7 +1615,7 @@
   },
   {
    "rank": 202,
-   "comp": "IR1",
+   "comp": "EC1N",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1623,7 +1623,7 @@
   },
   {
    "rank": 203,
-   "comp": "IS1",
+   "comp": "EST1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1631,7 +1631,7 @@
   },
   {
    "rank": 204,
-   "comp": "KAS1",
+   "comp": "FARO",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1639,7 +1639,7 @@
   },
   {
    "rank": 205,
-   "comp": "KG1L",
+   "comp": "FI1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1647,7 +1647,7 @@
   },
   {
    "rank": 206,
-   "comp": "LET1",
+   "comp": "FIJ1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1655,7 +1655,7 @@
   },
   {
    "rank": 207,
-   "comp": "LI1",
+   "comp": "IND1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1663,7 +1663,7 @@
   },
   {
    "rank": 208,
-   "comp": "MEX1",
+   "comp": "IR1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1671,7 +1671,7 @@
   },
   {
    "rank": 209,
-   "comp": "MLS1",
+   "comp": "IS1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1679,7 +1679,7 @@
   },
   {
    "rank": 210,
-   "comp": "NNL1",
+   "comp": "KAS1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1687,7 +1687,7 @@
   },
   {
    "rank": 211,
-   "comp": "PN1C",
+   "comp": "KG1L",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1695,7 +1695,7 @@
   },
   {
    "rank": 212,
-   "comp": "PR1A",
+   "comp": "LET1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1703,7 +1703,7 @@
   },
   {
    "rank": 213,
-   "comp": "TDEA",
+   "comp": "LI1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1711,7 +1711,7 @@
   },
   {
    "rank": 214,
-   "comp": "TLE1",
+   "comp": "MEX1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1719,7 +1719,7 @@
   },
   {
    "rank": 215,
-   "comp": "URU1",
+   "comp": "MLS1",
    "label": 2025,
    "reason": "core",
    "last_game": null,
@@ -1727,6 +1727,54 @@
   },
   {
    "rank": 216,
+   "comp": "NNL1",
+   "label": 2025,
+   "reason": "core",
+   "last_game": null,
+   "class": "calendar"
+  },
+  {
+   "rank": 217,
+   "comp": "PN1C",
+   "label": 2025,
+   "reason": "core",
+   "last_game": null,
+   "class": "calendar"
+  },
+  {
+   "rank": 218,
+   "comp": "PR1A",
+   "label": 2025,
+   "reason": "core",
+   "last_game": null,
+   "class": "calendar"
+  },
+  {
+   "rank": 219,
+   "comp": "TDEA",
+   "label": 2025,
+   "reason": "core",
+   "last_game": null,
+   "class": "calendar"
+  },
+  {
+   "rank": 220,
+   "comp": "TLE1",
+   "label": 2025,
+   "reason": "core",
+   "last_game": null,
+   "class": "calendar"
+  },
+  {
+   "rank": 221,
+   "comp": "URU1",
+   "label": 2025,
+   "reason": "core",
+   "last_game": null,
+   "class": "calendar"
+  },
+  {
+   "rank": 222,
    "comp": "VZ1A",
    "label": 2025,
    "reason": "core",
