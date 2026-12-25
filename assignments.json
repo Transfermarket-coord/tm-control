@@ -27,25 +27,25 @@
       10
     ]
   },
-  "total_competitions": 435,
+  "total_competitions": 529,
   "by_tier": {
     "1": 1,
     "2": 2,
     "3": 432
   },
   "competitions_per_account": {
-    "1": 41,
-    "2": 36,
-    "3": 34,
-    "4": 36,
-    "5": 31,
-    "6": 42,
-    "7": 30,
-    "8": 32,
+    "1": 44,
+    "2": 44,
+    "3": 39,
+    "4": 44,
+    "5": 44,
+    "6": 45,
+    "7": 44,
+    "8": 43,
     "11": 49,
-    "12": 33,
-    "13": 35,
-    "14": 36
+    "12": 44,
+    "13": 44,
+    "14": 45
   },
   "by_account": {
     "1": [
@@ -89,7 +89,10 @@
       "SIN1",
       "SL2",
       "UNLA",
-      "WMQ4"
+      "WMQ4",
+      "MYC1",
+      "SUC",
+      "MALS"
     ],
     "2": [
       "19YL",
@@ -127,7 +130,15 @@
       "TRIN",
       "UGL1",
       "UKR2",
-      "WER1"
+      "WER1",
+      "MAJC",
+      "INIL",
+      "SERP",
+      "NEDC",
+      "VPO1",
+      "HKFA",
+      "GISC",
+      "SCIN"
     ],
     "3": [
       "AFCN",
@@ -163,7 +174,12 @@
       "TADS",
       "UNLC",
       "WMQ1",
-      "WRPO"
+      "WRPO",
+      "BGDP",
+      "ESCU",
+      "ESTS",
+      "SMRS",
+      "UZSC"
     ],
     "4": [
       "A2VI",
@@ -201,7 +217,15 @@
       "UN2",
       "URL3",
       "URSC",
-      "WER2"
+      "WER2",
+      "CGB",
+      "LUXP",
+      "INDC",
+      "BULP",
+      "CPO1",
+      "LAP1",
+      "SASS",
+      "SPCS"
     ],
     "5": [
       "A2",
@@ -234,7 +258,20 @@
       "UKR1",
       "UNLD",
       "VZ1A",
-      "WMQ6"
+      "WMQ6",
+      "FRC",
+      "IT3C",
+      "E3G1",
+      "TR3B",
+      "ROMP",
+      "FAC",
+      "CCB",
+      "ALBP",
+      "COBI",
+      "EGYP",
+      "SINP",
+      "SMP1",
+      "ROMS"
     ],
     "6": [
       "A168",
@@ -278,7 +315,10 @@
       "UCOL",
       "UNLB",
       "WMQ3",
-      "ZYP1"
+      "ZYP1",
+      "MNEC",
+      "CSC2",
+      "AGSC"
     ],
     "7": [
       "A1",
@@ -310,7 +350,21 @@
       "UNFI",
       "UNPO",
       "WMQ2",
-      "WMQ5"
+      "WMQ5",
+      "ATRM",
+      "WALE",
+      "LIB1",
+      "UKRP",
+      "GRP",
+      "ALGP",
+      "MAL3",
+      "ISPO",
+      "MARP",
+      "SRL1",
+      "VEC1",
+      "ANDP",
+      "CSPC",
+      "SKKO"
     ],
     "8": [
       "AC2Q",
@@ -344,7 +398,18 @@
       "TR2",
       "TSP",
       "USC",
-      "WAL2"
+      "WAL2",
+      "SER2",
+      "ARG3",
+      "NLP",
+      "PFL1",
+      "AND2",
+      "CRPO",
+      "SLP",
+      "KOP1",
+      "UAEP",
+      "ARSC",
+      "WRSP"
     ],
     "11": [
       "ACL2",
@@ -430,7 +495,18 @@
       "SER1",
       "THA1",
       "VIE1",
-      "WAF1"
+      "WAF1",
+      "TRP",
+      "IN3L",
+      "MAL2",
+      "UNGP",
+      "KRC",
+      "MWP1",
+      "DO1P",
+      "IND2",
+      "GIRC",
+      "GBCS",
+      "BGSC"
     ],
     "13": [
       "ACEQ",
@@ -467,7 +543,16 @@
       "UNG1",
       "URU1",
       "UZ2L",
-      "WAFF"
+      "WAFF",
+      "SKC",
+      "IND1",
+      "THFA",
+      "IRNP",
+      "INSC",
+      "ML1P",
+      "IRQC",
+      "CYSC",
+      "UASC"
     ],
     "14": [
       "17AC",
@@ -505,7 +590,17 @@
       "TRS",
       "TS1",
       "UR2T",
-      "USL"
+      "USL",
+      "ASPK",
+      "NILC",
+      "BIHP",
+      "TUNP",
+      "ARPO",
+      "QEC1",
+      "NMAP",
+      "IRSC",
+      "TFL2"
     ]
-  }
+  },
+  "note_20261225": "93 competitions lost in the discovery run of 2026-07-05 restored from commit 1c3cd18, CGB (EFL Cup) added; appended at the end of each list"
 }
