@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:35:02+00:00",
+ "generated_at": "2026-12-29T01:35:01+00:00",
  "season": 2026,
  "n": 240,
  "n_active": 212,
@@ -305,7 +305,7 @@
    "comp": "AUS1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-27",
+   "last_game": "2026-12-28",
    "class": "split"
   },
   {
@@ -929,7 +929,7 @@
    "comp": "LPL",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-03",
+   "last_game": "2026-12-13",
    "class": "split"
   },
   {
