@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T09:35:01+00:00",
+ "generated_at": "2026-12-30T01:35:01+00:00",
  "season": 2026,
- "n": 240,
- "n_active": 212,
+ "n": 239,
+ "n_active": 210,
  "entries": [
   {
    "rank": 1,
@@ -369,7 +369,7 @@
    "comp": "BSL1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-20",
+   "last_game": "2026-12-23",
    "class": "split"
   },
   {
@@ -985,7 +985,7 @@
    "comp": "MAR1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-25",
+   "last_game": "2026-12-27",
    "class": "split"
   },
   {
@@ -1198,14 +1198,6 @@
   },
   {
    "rank": 150,
-   "comp": "PRA1",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-11-24",
-   "class": "split"
-  },
-  {
-   "rank": 151,
    "comp": "PT3A",
    "label": 2026,
    "reason": "active",
@@ -1213,7 +1205,7 @@
    "class": "split"
   },
   {
-   "rank": 152,
+   "rank": 151,
    "comp": "PYC1",
    "label": 2026,
    "reason": "active",
@@ -1221,7 +1213,7 @@
    "class": "split"
   },
   {
-   "rank": 153,
+   "rank": 152,
    "comp": "QSL",
    "label": 2026,
    "reason": "active",
@@ -1229,7 +1221,7 @@
    "class": "split"
   },
   {
-   "rank": 154,
+   "rank": 153,
    "comp": "QU2L",
    "label": 2026,
    "reason": "active",
@@ -1237,7 +1229,7 @@
    "class": "split"
   },
   {
-   "rank": 155,
+   "rank": 154,
    "comp": "RO1",
    "label": 2026,
    "reason": "active",
@@ -1245,7 +1237,7 @@
    "class": "split"
   },
   {
-   "rank": 156,
+   "rank": 155,
    "comp": "RO2",
    "label": 2026,
    "reason": "active",
@@ -1253,7 +1245,7 @@
    "class": "split"
   },
   {
-   "rank": 157,
+   "rank": 156,
    "comp": "ROMP",
    "label": 2026,
    "reason": "active",
@@ -1261,7 +1253,7 @@
    "class": "split"
   },
   {
-   "rank": 158,
+   "rank": 157,
    "comp": "RU2",
    "label": 2026,
    "reason": "active",
@@ -1269,7 +1261,7 @@
    "class": "split"
   },
   {
-   "rank": 159,
+   "rank": 158,
    "comp": "RUP",
    "label": 2026,
    "reason": "active",
@@ -1277,7 +1269,7 @@
    "class": "split"
   },
   {
-   "rank": 160,
+   "rank": 159,
    "comp": "RWA1",
    "label": 2026,
    "reason": "active",
@@ -1285,7 +1277,7 @@
    "class": "split"
   },
   {
-   "rank": 161,
+   "rank": 160,
    "comp": "SA1",
    "label": 2026,
    "reason": "active",
@@ -1293,7 +1285,7 @@
    "class": "split"
   },
   {
-   "rank": 162,
+   "rank": 161,
    "comp": "SA2L",
    "label": 2026,
    "reason": "active",
@@ -1301,7 +1293,7 @@
    "class": "split"
   },
   {
-   "rank": 163,
+   "rank": 162,
    "comp": "SASS",
    "label": 2026,
    "reason": "active",
@@ -1309,7 +1301,7 @@
    "class": "split"
   },
   {
-   "rank": 164,
+   "rank": 163,
    "comp": "SC2",
    "label": 2026,
    "reason": "active",
@@ -1317,7 +1309,7 @@
    "class": "split"
   },
   {
-   "rank": 165,
+   "rank": 164,
    "comp": "SC3",
    "label": 2026,
    "reason": "active",
@@ -1325,7 +1317,7 @@
    "class": "split"
   },
   {
-   "rank": 166,
+   "rank": 165,
    "comp": "SCC",
    "label": 2026,
    "reason": "active",
@@ -1333,7 +1325,7 @@
    "class": "split"
   },
   {
-   "rank": 167,
+   "rank": 166,
    "comp": "SCI",
    "label": 2026,
    "reason": "active",
@@ -1341,7 +1333,7 @@
    "class": "split"
   },
   {
-   "rank": 168,
+   "rank": 167,
    "comp": "SEN1",
    "label": 2026,
    "reason": "active",
@@ -1349,7 +1341,7 @@
    "class": "split"
   },
   {
-   "rank": 169,
+   "rank": 168,
    "comp": "SEN2",
    "label": 2026,
    "reason": "active",
@@ -1357,7 +1349,7 @@
    "class": "split"
   },
   {
-   "rank": 170,
+   "rank": 169,
    "comp": "SER1",
    "label": 2026,
    "reason": "active",
@@ -1365,7 +1357,7 @@
    "class": "split"
   },
   {
-   "rank": 171,
+   "rank": 170,
    "comp": "SER2",
    "label": 2026,
    "reason": "active",
@@ -1373,7 +1365,7 @@
    "class": "split"
   },
   {
-   "rank": 172,
+   "rank": 171,
    "comp": "SERP",
    "label": 2026,
    "reason": "active",
@@ -1381,7 +1373,7 @@
    "class": "split"
   },
   {
-   "rank": 173,
+   "rank": 172,
    "comp": "SFA",
    "label": 2026,
    "reason": "active",
@@ -1389,7 +1381,7 @@
    "class": "split"
   },
   {
-   "rank": 174,
+   "rank": 173,
    "comp": "SFA1",
    "label": 2026,
    "reason": "active",
@@ -1397,7 +1389,7 @@
    "class": "split"
   },
   {
-   "rank": 175,
+   "rank": 174,
    "comp": "SIN1",
    "label": 2026,
    "reason": "active",
@@ -1405,15 +1397,7 @@
    "class": "split"
   },
   {
-   "rank": 176,
-   "comp": "SKC",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-11-24",
-   "class": "split"
-  },
-  {
-   "rank": 177,
+   "rank": 175,
    "comp": "SL1",
    "label": 2026,
    "reason": "active",
@@ -1421,7 +1405,7 @@
    "class": "split"
   },
   {
-   "rank": 178,
+   "rank": 176,
    "comp": "SL2",
    "label": 2026,
    "reason": "active",
@@ -1429,7 +1413,7 @@
    "class": "split"
   },
   {
-   "rank": 179,
+   "rank": 177,
    "comp": "SLO1",
    "label": 2026,
    "reason": "active",
@@ -1437,7 +1421,7 @@
    "class": "split"
   },
   {
-   "rank": 180,
+   "rank": 178,
    "comp": "SLP",
    "label": 2026,
    "reason": "active",
@@ -1445,7 +1429,7 @@
    "class": "split"
   },
   {
-   "rank": 181,
+   "rank": 179,
    "comp": "SMR1",
    "label": 2026,
    "reason": "active",
@@ -1453,15 +1437,15 @@
    "class": "split"
   },
   {
-   "rank": 182,
+   "rank": 180,
    "comp": "SR1L",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-11-27",
+   "last_game": "2026-12-05",
    "class": "split"
   },
   {
-   "rank": 183,
+   "rank": 181,
    "comp": "TELK",
    "label": 2026,
    "reason": "active",
@@ -1469,7 +1453,7 @@
    "class": "split"
   },
   {
-   "rank": 184,
+   "rank": 182,
    "comp": "TFPL",
    "label": 2026,
    "reason": "active",
@@ -1477,7 +1461,7 @@
    "class": "split"
   },
   {
-   "rank": 185,
+   "rank": 183,
    "comp": "THA1",
    "label": 2026,
    "reason": "active",
@@ -1485,7 +1469,7 @@
    "class": "split"
   },
   {
-   "rank": 186,
+   "rank": 184,
    "comp": "THA2",
    "label": 2026,
    "reason": "active",
@@ -1493,7 +1477,7 @@
    "class": "split"
   },
   {
-   "rank": 187,
+   "rank": 185,
    "comp": "THFA",
    "label": 2026,
    "reason": "active",
@@ -1501,7 +1485,7 @@
    "class": "split"
   },
   {
-   "rank": 188,
+   "rank": 186,
    "comp": "TR2",
    "label": 2026,
    "reason": "active",
@@ -1509,7 +1493,7 @@
    "class": "split"
   },
   {
-   "rank": 189,
+   "rank": 187,
    "comp": "TR3A",
    "label": 2026,
    "reason": "active",
@@ -1517,7 +1501,7 @@
    "class": "split"
   },
   {
-   "rank": 190,
+   "rank": 188,
    "comp": "TR3B",
    "label": 2026,
    "reason": "active",
@@ -1525,7 +1509,7 @@
    "class": "split"
   },
   {
-   "rank": 191,
+   "rank": 189,
    "comp": "TRP",
    "label": 2026,
    "reason": "active",
@@ -1533,7 +1517,7 @@
    "class": "split"
   },
   {
-   "rank": 192,
+   "rank": 190,
    "comp": "TS1",
    "label": 2026,
    "reason": "active",
@@ -1541,7 +1525,7 @@
    "class": "split"
   },
   {
-   "rank": 193,
+   "rank": 191,
    "comp": "TS2",
    "label": 2026,
    "reason": "active",
@@ -1549,7 +1533,7 @@
    "class": "split"
   },
   {
-   "rank": 194,
+   "rank": 192,
    "comp": "TSP",
    "label": 2026,
    "reason": "active",
@@ -1557,7 +1541,7 @@
    "class": "split"
   },
   {
-   "rank": 195,
+   "rank": 193,
    "comp": "TUN1",
    "label": 2026,
    "reason": "active",
@@ -1565,7 +1549,7 @@
    "class": "split"
   },
   {
-   "rank": 196,
+   "rank": 194,
    "comp": "UA3L",
    "label": 2026,
    "reason": "active",
@@ -1573,7 +1557,7 @@
    "class": "split"
   },
   {
-   "rank": 197,
+   "rank": 195,
    "comp": "UAE1",
    "label": 2026,
    "reason": "active",
@@ -1581,7 +1565,7 @@
    "class": "split"
   },
   {
-   "rank": 198,
+   "rank": 196,
    "comp": "UAE2",
    "label": 2026,
    "reason": "active",
@@ -1589,7 +1573,7 @@
    "class": "split"
   },
   {
-   "rank": 199,
+   "rank": 197,
    "comp": "UCOL",
    "label": 2026,
    "reason": "active",
@@ -1597,7 +1581,7 @@
    "class": "split"
   },
   {
-   "rank": 200,
+   "rank": 198,
    "comp": "UGL1",
    "label": 2026,
    "reason": "active",
@@ -1605,7 +1589,7 @@
    "class": "split"
   },
   {
-   "rank": 201,
+   "rank": 199,
    "comp": "UKR2",
    "label": 2026,
    "reason": "active",
@@ -1613,7 +1597,7 @@
    "class": "split"
   },
   {
-   "rank": 202,
+   "rank": 200,
    "comp": "UN2",
    "label": 2026,
    "reason": "active",
@@ -1621,7 +1605,7 @@
    "class": "split"
   },
   {
-   "rank": 203,
+   "rank": 201,
    "comp": "UNG1",
    "label": 2026,
    "reason": "active",
@@ -1629,7 +1613,7 @@
    "class": "split"
   },
   {
-   "rank": 204,
+   "rank": 202,
    "comp": "URP1",
    "label": 2026,
    "reason": "active",
@@ -1637,7 +1621,7 @@
    "class": "split"
   },
   {
-   "rank": 205,
+   "rank": 203,
    "comp": "VIE1",
    "label": 2026,
    "reason": "active",
@@ -1645,7 +1629,7 @@
    "class": "split"
   },
   {
-   "rank": 206,
+   "rank": 204,
    "comp": "WAL1",
    "label": 2026,
    "reason": "active",
@@ -1653,7 +1637,7 @@
    "class": "split"
   },
   {
-   "rank": 207,
+   "rank": 205,
    "comp": "WAL2",
    "label": 2026,
    "reason": "active",
@@ -1661,7 +1645,7 @@
    "class": "split"
   },
   {
-   "rank": 208,
+   "rank": 206,
    "comp": "WALE",
    "label": 2026,
    "reason": "active",
@@ -1669,7 +1653,7 @@
    "class": "split"
   },
   {
-   "rank": 209,
+   "rank": 207,
    "comp": "WRPO",
    "label": 2026,
    "reason": "active",
@@ -1677,7 +1661,7 @@
    "class": "split"
   },
   {
-   "rank": 210,
+   "rank": 208,
    "comp": "ZYP1",
    "label": 2026,
    "reason": "active",
@@ -1685,7 +1669,7 @@
    "class": "split"
   },
   {
-   "rank": 211,
+   "rank": 209,
    "comp": "ARCA",
    "label": 2025,
    "reason": "active",
@@ -1693,7 +1677,7 @@
    "class": "calendar"
   },
   {
-   "rank": 212,
+   "rank": 210,
    "comp": "BO1A",
    "label": 2025,
    "reason": "active",
@@ -1701,7 +1685,7 @@
    "class": "calendar"
   },
   {
-   "rank": 213,
+   "rank": 211,
    "comp": "BRA1",
    "label": 2025,
    "reason": "active",
@@ -1709,7 +1693,7 @@
    "class": "calendar"
   },
   {
-   "rank": 214,
+   "rank": 212,
    "comp": "BRC",
    "label": 2025,
    "reason": "active",
@@ -1717,7 +1701,7 @@
    "class": "calendar"
   },
   {
-   "rank": 215,
+   "rank": 213,
    "comp": "CH1C",
    "label": 2025,
    "reason": "active",
@@ -1725,7 +1709,7 @@
    "class": "calendar"
   },
   {
-   "rank": 216,
+   "rank": 214,
    "comp": "CHFA",
    "label": 2025,
    "reason": "active",
@@ -1733,7 +1717,7 @@
    "class": "calendar"
   },
   {
-   "rank": 217,
+   "rank": 215,
    "comp": "CLI",
    "label": 2025,
    "reason": "active",
@@ -1741,7 +1725,7 @@
    "class": "calendar"
   },
   {
-   "rank": 218,
+   "rank": 216,
    "comp": "CLPD",
    "label": 2025,
    "reason": "active",
@@ -1749,7 +1733,7 @@
    "class": "calendar"
   },
   {
-   "rank": 219,
+   "rank": 217,
    "comp": "COPO",
    "label": 2025,
    "reason": "active",
@@ -1757,7 +1741,7 @@
    "class": "calendar"
   },
   {
-   "rank": 220,
+   "rank": 218,
    "comp": "ECUP",
    "label": 2025,
    "reason": "active",
@@ -1765,7 +1749,7 @@
    "class": "calendar"
   },
   {
-   "rank": 221,
+   "rank": 219,
    "comp": "GE1N",
    "label": 2025,
    "reason": "active",
@@ -1773,7 +1757,7 @@
    "class": "calendar"
   },
   {
-   "rank": 222,
+   "rank": 220,
    "comp": "GEO2",
    "label": 2025,
    "reason": "active",
@@ -1781,7 +1765,7 @@
    "class": "calendar"
   },
   {
-   "rank": 223,
+   "rank": 221,
    "comp": "GEP1",
    "label": 2025,
    "reason": "active",
@@ -1789,7 +1773,7 @@
    "class": "split"
   },
   {
-   "rank": 224,
+   "rank": 222,
    "comp": "JEMP",
    "label": 2025,
    "reason": "active",
@@ -1797,7 +1781,7 @@
    "class": "split"
   },
   {
-   "rank": 225,
+   "rank": 223,
    "comp": "KOBU",
    "label": 2025,
    "reason": "active",
@@ -1805,7 +1789,7 @@
    "class": "calendar"
   },
   {
-   "rank": 226,
+   "rank": 224,
    "comp": "NO1",
    "label": 2025,
    "reason": "active",
@@ -1813,7 +1797,7 @@
    "class": "calendar"
   },
   {
-   "rank": 227,
+   "rank": 225,
    "comp": "NZNL",
    "label": 2025,
    "reason": "active",
@@ -1821,7 +1805,7 @@
    "class": "calendar"
   },
   {
-   "rank": 228,
+   "rank": 226,
    "comp": "RSK1",
    "label": 2025,
    "reason": "active",
@@ -1829,7 +1813,7 @@
    "class": "calendar"
   },
   {
-   "rank": 229,
+   "rank": 227,
    "comp": "RSK2",
    "label": 2025,
    "reason": "active",
@@ -1837,7 +1821,7 @@
    "class": "calendar"
   },
   {
-   "rank": 230,
+   "rank": 228,
    "comp": "SE1",
    "label": 2025,
    "reason": "active",
@@ -1845,7 +1829,7 @@
    "class": "calendar"
   },
   {
-   "rank": 231,
+   "rank": 229,
    "comp": "TAD1",
    "label": 2025,
    "reason": "active",
@@ -1853,7 +1837,7 @@
    "class": "calendar"
   },
   {
-   "rank": 232,
+   "rank": 230,
    "comp": "UZ1",
    "label": 2025,
    "reason": "active",
@@ -1861,7 +1845,7 @@
    "class": "calendar"
   },
   {
-   "rank": 233,
+   "rank": 231,
    "comp": "VEC1",
    "label": 2025,
    "reason": "active",
@@ -1869,7 +1853,7 @@
    "class": "calendar"
   },
   {
-   "rank": 234,
+   "rank": 232,
    "comp": "WER1",
    "label": 2025,
    "reason": "active",
@@ -1877,7 +1861,7 @@
    "class": "calendar"
   },
   {
-   "rank": 235,
+   "rank": 233,
    "comp": "COM1",
    "label": 2026,
    "reason": "core",
@@ -1885,7 +1869,7 @@
    "class": "split"
   },
   {
-   "rank": 236,
+   "rank": 234,
    "comp": "D1AP",
    "label": 2026,
    "reason": "core",
@@ -1893,7 +1877,7 @@
    "class": "split"
   },
   {
-   "rank": 237,
+   "rank": 235,
    "comp": "DOM1",
    "label": 2026,
    "reason": "core",
@@ -1901,7 +1885,7 @@
    "class": "split"
   },
   {
-   "rank": 238,
+   "rank": 236,
    "comp": "JO1L",
    "label": 2026,
    "reason": "core",
@@ -1909,7 +1893,7 @@
    "class": "split"
   },
   {
-   "rank": 239,
+   "rank": 237,
    "comp": "PN1A",
    "label": 2026,
    "reason": "core",
@@ -1917,7 +1901,15 @@
    "class": "split"
   },
   {
-   "rank": 240,
+   "rank": 238,
+   "comp": "PRA1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 239,
    "comp": "SL1A",
    "label": 2026,
    "reason": "core",
