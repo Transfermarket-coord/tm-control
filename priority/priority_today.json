@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:35:01+00:00",
+ "generated_at": "2026-12-30T09:35:02+00:00",
  "season": 2026,
  "n": 239,
  "n_active": 210,
@@ -9,7 +9,7 @@
    "comp": "GB1",
    "label": 2026,
    "reason": "top",
-   "last_game": "2026-12-27",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -57,7 +57,7 @@
    "comp": "PO1",
    "label": 2026,
    "reason": "top",
-   "last_game": "2026-12-28",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -81,7 +81,7 @@
    "comp": "GB2",
    "label": 2026,
    "reason": "top",
-   "last_game": "2026-12-26",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -305,7 +305,7 @@
    "comp": "AUS1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-28",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -353,7 +353,7 @@
    "comp": "BGDP",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-22",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -545,7 +545,7 @@
    "comp": "EGY1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-28",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -593,7 +593,7 @@
    "comp": "GB3",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-26",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -713,7 +713,7 @@
    "comp": "IRN1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-25",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -745,7 +745,7 @@
    "comp": "IRQ1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-26",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -769,7 +769,7 @@
    "comp": "ISR1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-21",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -929,7 +929,7 @@
    "comp": "LPL",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-13",
+   "last_game": "2026-12-25",
    "class": "split"
   },
   {
@@ -1089,7 +1089,7 @@
    "comp": "NIR1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-26",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -1177,7 +1177,7 @@
    "comp": "PO2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-27",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -1289,7 +1289,7 @@
    "comp": "SA2L",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-28",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -1337,7 +1337,7 @@
    "comp": "SEN1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-26",
+   "last_game": "2026-12-27",
    "class": "split"
   },
   {
@@ -1345,7 +1345,7 @@
    "comp": "SEN2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-26",
+   "last_game": "2026-12-27",
    "class": "split"
   },
   {
@@ -1561,7 +1561,7 @@
    "comp": "UAE1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-25",
+   "last_game": "2026-12-29",
    "class": "split"
   },
   {
@@ -1585,7 +1585,7 @@
    "comp": "UGL1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-23",
+   "last_game": "2026-12-28",
    "class": "split"
   },
   {
