@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T09:35:02+00:00",
+ "generated_at": "2027-01-01T01:35:02+00:00",
  "season": 2026,
- "n": 238,
- "n_active": 209,
+ "n": 275,
+ "n_active": 208,
  "entries": [
   {
    "rank": 1,
@@ -737,7 +737,7 @@
    "comp": "IRQ1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-29",
+   "last_game": "2026-12-30",
    "class": "split"
   },
   {
@@ -833,7 +833,7 @@
    "comp": "JPL1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-29",
+   "last_game": "2026-12-30",
    "class": "split"
   },
   {
@@ -1254,14 +1254,6 @@
   },
   {
    "rank": 157,
-   "comp": "RUP",
-   "label": 2026,
-   "reason": "active",
-   "last_game": "2026-11-26",
-   "class": "split"
-  },
-  {
-   "rank": 158,
    "comp": "RWA1",
    "label": 2026,
    "reason": "active",
@@ -1269,7 +1261,7 @@
    "class": "split"
   },
   {
-   "rank": 159,
+   "rank": 158,
    "comp": "SA1",
    "label": 2026,
    "reason": "active",
@@ -1277,7 +1269,7 @@
    "class": "split"
   },
   {
-   "rank": 160,
+   "rank": 159,
    "comp": "SA2L",
    "label": 2026,
    "reason": "active",
@@ -1285,7 +1277,7 @@
    "class": "split"
   },
   {
-   "rank": 161,
+   "rank": 160,
    "comp": "SASS",
    "label": 2026,
    "reason": "active",
@@ -1293,7 +1285,7 @@
    "class": "split"
   },
   {
-   "rank": 162,
+   "rank": 161,
    "comp": "SC2",
    "label": 2026,
    "reason": "active",
@@ -1301,7 +1293,7 @@
    "class": "split"
   },
   {
-   "rank": 163,
+   "rank": 162,
    "comp": "SC3",
    "label": 2026,
    "reason": "active",
@@ -1309,7 +1301,7 @@
    "class": "split"
   },
   {
-   "rank": 164,
+   "rank": 163,
    "comp": "SCC",
    "label": 2026,
    "reason": "active",
@@ -1317,7 +1309,7 @@
    "class": "split"
   },
   {
-   "rank": 165,
+   "rank": 164,
    "comp": "SCI",
    "label": 2026,
    "reason": "active",
@@ -1325,7 +1317,7 @@
    "class": "split"
   },
   {
-   "rank": 166,
+   "rank": 165,
    "comp": "SEN1",
    "label": 2026,
    "reason": "active",
@@ -1333,7 +1325,7 @@
    "class": "split"
   },
   {
-   "rank": 167,
+   "rank": 166,
    "comp": "SEN2",
    "label": 2026,
    "reason": "active",
@@ -1341,7 +1333,7 @@
    "class": "split"
   },
   {
-   "rank": 168,
+   "rank": 167,
    "comp": "SER1",
    "label": 2026,
    "reason": "active",
@@ -1349,7 +1341,7 @@
    "class": "split"
   },
   {
-   "rank": 169,
+   "rank": 168,
    "comp": "SER2",
    "label": 2026,
    "reason": "active",
@@ -1357,7 +1349,7 @@
    "class": "split"
   },
   {
-   "rank": 170,
+   "rank": 169,
    "comp": "SERP",
    "label": 2026,
    "reason": "active",
@@ -1365,7 +1357,7 @@
    "class": "split"
   },
   {
-   "rank": 171,
+   "rank": 170,
    "comp": "SFA",
    "label": 2026,
    "reason": "active",
@@ -1373,7 +1365,7 @@
    "class": "split"
   },
   {
-   "rank": 172,
+   "rank": 171,
    "comp": "SFA1",
    "label": 2026,
    "reason": "active",
@@ -1381,7 +1373,7 @@
    "class": "split"
   },
   {
-   "rank": 173,
+   "rank": 172,
    "comp": "SIN1",
    "label": 2026,
    "reason": "active",
@@ -1389,7 +1381,7 @@
    "class": "split"
   },
   {
-   "rank": 174,
+   "rank": 173,
    "comp": "SL1",
    "label": 2026,
    "reason": "active",
@@ -1397,7 +1389,7 @@
    "class": "split"
   },
   {
-   "rank": 175,
+   "rank": 174,
    "comp": "SL2",
    "label": 2026,
    "reason": "active",
@@ -1405,7 +1397,7 @@
    "class": "split"
   },
   {
-   "rank": 176,
+   "rank": 175,
    "comp": "SLO1",
    "label": 2026,
    "reason": "active",
@@ -1413,7 +1405,7 @@
    "class": "split"
   },
   {
-   "rank": 177,
+   "rank": 176,
    "comp": "SLP",
    "label": 2026,
    "reason": "active",
@@ -1421,7 +1413,7 @@
    "class": "split"
   },
   {
-   "rank": 178,
+   "rank": 177,
    "comp": "SMR1",
    "label": 2026,
    "reason": "active",
@@ -1429,7 +1421,7 @@
    "class": "split"
   },
   {
-   "rank": 179,
+   "rank": 178,
    "comp": "SR1L",
    "label": 2026,
    "reason": "active",
@@ -1437,7 +1429,7 @@
    "class": "split"
   },
   {
-   "rank": 180,
+   "rank": 179,
    "comp": "TELK",
    "label": 2026,
    "reason": "active",
@@ -1445,7 +1437,7 @@
    "class": "split"
   },
   {
-   "rank": 181,
+   "rank": 180,
    "comp": "TFPL",
    "label": 2026,
    "reason": "active",
@@ -1453,7 +1445,7 @@
    "class": "split"
   },
   {
-   "rank": 182,
+   "rank": 181,
    "comp": "THA1",
    "label": 2026,
    "reason": "active",
@@ -1461,7 +1453,7 @@
    "class": "split"
   },
   {
-   "rank": 183,
+   "rank": 182,
    "comp": "THA2",
    "label": 2026,
    "reason": "active",
@@ -1469,7 +1461,7 @@
    "class": "split"
   },
   {
-   "rank": 184,
+   "rank": 183,
    "comp": "THFA",
    "label": 2026,
    "reason": "active",
@@ -1477,7 +1469,7 @@
    "class": "split"
   },
   {
-   "rank": 185,
+   "rank": 184,
    "comp": "TR2",
    "label": 2026,
    "reason": "active",
@@ -1485,7 +1477,7 @@
    "class": "split"
   },
   {
-   "rank": 186,
+   "rank": 185,
    "comp": "TR3A",
    "label": 2026,
    "reason": "active",
@@ -1493,7 +1485,7 @@
    "class": "split"
   },
   {
-   "rank": 187,
+   "rank": 186,
    "comp": "TR3B",
    "label": 2026,
    "reason": "active",
@@ -1501,7 +1493,7 @@
    "class": "split"
   },
   {
-   "rank": 188,
+   "rank": 187,
    "comp": "TRP",
    "label": 2026,
    "reason": "active",
@@ -1509,7 +1501,7 @@
    "class": "split"
   },
   {
-   "rank": 189,
+   "rank": 188,
    "comp": "TS1",
    "label": 2026,
    "reason": "active",
@@ -1517,7 +1509,7 @@
    "class": "split"
   },
   {
-   "rank": 190,
+   "rank": 189,
    "comp": "TS2",
    "label": 2026,
    "reason": "active",
@@ -1525,7 +1517,7 @@
    "class": "split"
   },
   {
-   "rank": 191,
+   "rank": 190,
    "comp": "TSP",
    "label": 2026,
    "reason": "active",
@@ -1533,7 +1525,7 @@
    "class": "split"
   },
   {
-   "rank": 192,
+   "rank": 191,
    "comp": "TUN1",
    "label": 2026,
    "reason": "active",
@@ -1541,7 +1533,7 @@
    "class": "split"
   },
   {
-   "rank": 193,
+   "rank": 192,
    "comp": "UA3L",
    "label": 2026,
    "reason": "active",
@@ -1549,7 +1541,7 @@
    "class": "split"
   },
   {
-   "rank": 194,
+   "rank": 193,
    "comp": "UAE1",
    "label": 2026,
    "reason": "active",
@@ -1557,7 +1549,7 @@
    "class": "split"
   },
   {
-   "rank": 195,
+   "rank": 194,
    "comp": "UAE2",
    "label": 2026,
    "reason": "active",
@@ -1565,7 +1557,7 @@
    "class": "split"
   },
   {
-   "rank": 196,
+   "rank": 195,
    "comp": "UCOL",
    "label": 2026,
    "reason": "active",
@@ -1573,15 +1565,15 @@
    "class": "split"
   },
   {
-   "rank": 197,
+   "rank": 196,
    "comp": "UGL1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-29",
+   "last_game": "2026-12-30",
    "class": "split"
   },
   {
-   "rank": 198,
+   "rank": 197,
    "comp": "UKR2",
    "label": 2026,
    "reason": "active",
@@ -1589,7 +1581,7 @@
    "class": "split"
   },
   {
-   "rank": 199,
+   "rank": 198,
    "comp": "UN2",
    "label": 2026,
    "reason": "active",
@@ -1597,7 +1589,7 @@
    "class": "split"
   },
   {
-   "rank": 200,
+   "rank": 199,
    "comp": "UNG1",
    "label": 2026,
    "reason": "active",
@@ -1605,7 +1597,7 @@
    "class": "split"
   },
   {
-   "rank": 201,
+   "rank": 200,
    "comp": "URP1",
    "label": 2026,
    "reason": "active",
@@ -1613,7 +1605,7 @@
    "class": "split"
   },
   {
-   "rank": 202,
+   "rank": 201,
    "comp": "VIE1",
    "label": 2026,
    "reason": "active",
@@ -1621,7 +1613,7 @@
    "class": "split"
   },
   {
-   "rank": 203,
+   "rank": 202,
    "comp": "WAL1",
    "label": 2026,
    "reason": "active",
@@ -1629,7 +1621,7 @@
    "class": "split"
   },
   {
-   "rank": 204,
+   "rank": 203,
    "comp": "WAL2",
    "label": 2026,
    "reason": "active",
@@ -1637,7 +1629,7 @@
    "class": "split"
   },
   {
-   "rank": 205,
+   "rank": 204,
    "comp": "WALE",
    "label": 2026,
    "reason": "active",
@@ -1645,7 +1637,7 @@
    "class": "split"
   },
   {
-   "rank": 206,
+   "rank": 205,
    "comp": "WRPO",
    "label": 2026,
    "reason": "active",
@@ -1653,7 +1645,7 @@
    "class": "split"
   },
   {
-   "rank": 207,
+   "rank": 206,
    "comp": "ZYP1",
    "label": 2026,
    "reason": "active",
@@ -1661,103 +1653,103 @@
    "class": "split"
   },
   {
-   "rank": 208,
+   "rank": 207,
    "comp": "ARCA",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-02",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 209,
+   "rank": 208,
    "comp": "BO1A",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-13",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 210,
+   "rank": 209,
    "comp": "BRA1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-03",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 211,
+   "rank": 210,
    "comp": "BRC",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-06",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 212,
+   "rank": 211,
    "comp": "CH1C",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-13",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 213,
+   "rank": 212,
    "comp": "CHFA",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-06",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 214,
+   "rank": 213,
    "comp": "CLI",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-28",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 215,
+   "rank": 214,
    "comp": "CLPD",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-06",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 216,
+   "rank": 215,
    "comp": "COPO",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-19",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 217,
+   "rank": 216,
    "comp": "ECUP",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-11",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 218,
+   "rank": 217,
    "comp": "GE1N",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-05",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 219,
+   "rank": 218,
    "comp": "GEO2",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-04",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 220,
+   "rank": 219,
    "comp": "GEP1",
    "label": 2025,
    "reason": "active",
@@ -1765,7 +1757,7 @@
    "class": "split"
   },
   {
-   "rank": 221,
+   "rank": 220,
    "comp": "JEMP",
    "label": 2025,
    "reason": "active",
@@ -1773,87 +1765,151 @@
    "class": "split"
   },
   {
-   "rank": 222,
+   "rank": 221,
    "comp": "KOBU",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-10",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 223,
+   "rank": 222,
    "comp": "NO1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-13",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 224,
+   "rank": 223,
    "comp": "NZNL",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-06",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 225,
+   "rank": 224,
    "comp": "RSK1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-06",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 226,
+   "rank": 225,
    "comp": "RSK2",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-29",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 227,
+   "rank": 226,
    "comp": "SE1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-29",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 228,
+   "rank": 227,
    "comp": "TAD1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-27",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 229,
+   "rank": 228,
    "comp": "UZ1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-03",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 230,
+   "rank": 229,
    "comp": "VEC1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-12-02",
-   "class": "calendar"
+   "class": "unknown"
   },
   {
-   "rank": 231,
+   "rank": 230,
    "comp": "WER1",
    "label": 2025,
    "reason": "active",
    "last_game": "2026-11-29",
-   "class": "calendar"
+   "class": "unknown"
+  },
+  {
+   "rank": 231,
+   "comp": "ARG1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
   },
   {
    "rank": 232,
+   "comp": "BH1L",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 233,
+   "comp": "BO1A",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 234,
+   "comp": "BRA1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 235,
+   "comp": "CDN1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 236,
+   "comp": "CLPD",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 237,
+   "comp": "COL1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 238,
+   "comp": "COLP",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 239,
    "comp": "COM1",
    "label": 2026,
    "reason": "core",
@@ -1861,7 +1917,15 @@
    "class": "split"
   },
   {
-   "rank": 233,
+   "rank": 240,
+   "comp": "CSL",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 241,
    "comp": "D1AP",
    "label": 2026,
    "reason": "core",
@@ -1869,7 +1933,15 @@
    "class": "split"
   },
   {
-   "rank": 234,
+   "rank": 242,
+   "comp": "DO1P",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 243,
    "comp": "DOM1",
    "label": 2026,
    "reason": "core",
@@ -1877,7 +1949,71 @@
    "class": "split"
   },
   {
-   "rank": 235,
+   "rank": 244,
+   "comp": "EC1N",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 245,
+   "comp": "EST1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 246,
+   "comp": "FARO",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 247,
+   "comp": "FI1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 248,
+   "comp": "FIJ1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 249,
+   "comp": "GE1N",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 250,
+   "comp": "IR1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 251,
+   "comp": "IS1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 252,
    "comp": "JO1L",
    "label": 2026,
    "reason": "core",
@@ -1885,7 +2021,79 @@
    "class": "split"
   },
   {
-   "rank": 236,
+   "rank": 253,
+   "comp": "KAS1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 254,
+   "comp": "KG1L",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 255,
+   "comp": "LET1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 256,
+   "comp": "LI1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 257,
+   "comp": "MEX1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 258,
+   "comp": "MLS1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 259,
+   "comp": "NNL1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 260,
+   "comp": "NO1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 261,
+   "comp": "NZNL",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 262,
    "comp": "PN1A",
    "label": 2026,
    "reason": "core",
@@ -1893,7 +2101,23 @@
    "class": "split"
   },
   {
-   "rank": 237,
+   "rank": 263,
+   "comp": "PN1C",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 264,
+   "comp": "PR1A",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 265,
    "comp": "PRA1",
    "label": 2026,
    "reason": "core",
@@ -1901,12 +2125,84 @@
    "class": "split"
   },
   {
-   "rank": 238,
+   "rank": 266,
+   "comp": "RSK1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 267,
+   "comp": "SE1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 268,
    "comp": "SL1A",
    "label": 2026,
    "reason": "core",
    "last_game": null,
    "class": "split"
+  },
+  {
+   "rank": 269,
+   "comp": "TAD1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 270,
+   "comp": "TDEA",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 271,
+   "comp": "TLE1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 272,
+   "comp": "URU1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 273,
+   "comp": "UZ1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 274,
+   "comp": "VZ1A",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 275,
+   "comp": "WER1",
+   "label": 2026,
+   "reason": "core",
+   "last_game": null,
+   "class": "unknown"
   }
  ]
 }
