@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T01:35:02+00:00",
+ "generated_at": "2027-01-01T09:35:01+00:00",
  "season": 2026,
- "n": 275,
+ "n": 280,
  "n_active": 208,
  "entries": [
   {
@@ -305,7 +305,7 @@
    "comp": "AUS1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-30",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -553,7 +553,7 @@
    "comp": "ETP1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-23",
+   "last_game": "2026-12-28",
    "class": "split"
   },
   {
@@ -721,7 +721,7 @@
    "comp": "IRN3",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-30",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -737,7 +737,7 @@
    "comp": "IRQ1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-30",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -833,7 +833,7 @@
    "comp": "JPL1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-30",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -921,7 +921,7 @@
    "comp": "LPL",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-25",
+   "last_game": "2026-12-28",
    "class": "split"
   },
   {
@@ -985,7 +985,7 @@
    "comp": "MAY2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-27",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -1089,7 +1089,7 @@
    "comp": "NIR2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-27",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -1169,7 +1169,7 @@
    "comp": "PO2",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-29",
+   "last_game": "2026-12-30",
    "class": "split"
   },
   {
@@ -1177,7 +1177,7 @@
    "comp": "POPO",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-17",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -1257,7 +1257,7 @@
    "comp": "RWA1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-30",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -1265,7 +1265,7 @@
    "comp": "SA1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-21",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -1273,7 +1273,7 @@
    "comp": "SA2L",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-29",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -1617,7 +1617,7 @@
    "comp": "WAL1",
    "label": 2026,
    "reason": "active",
-   "last_game": "2026-12-26",
+   "last_game": "2026-12-31",
    "class": "split"
   },
   {
@@ -2201,6 +2201,46 @@
    "comp": "WER1",
    "label": 2026,
    "reason": "core",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 276,
+   "comp": "TUN1",
+   "label": 2025,
+   "reason": "lineups",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 277,
+   "comp": "TUNP",
+   "label": 2025,
+   "reason": "lineups",
+   "last_game": null,
+   "class": "unknown"
+  },
+  {
+   "rank": 278,
+   "comp": "UA3L",
+   "label": 2025,
+   "reason": "lineups",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 279,
+   "comp": "UGL1",
+   "label": 2025,
+   "reason": "lineups",
+   "last_game": null,
+   "class": "split"
+  },
+  {
+   "rank": 280,
+   "comp": "UZ2L",
+   "label": 2025,
+   "reason": "lineups",
    "last_game": null,
    "class": "unknown"
   }
